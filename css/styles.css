@@ -11,6 +11,8 @@
   --bar: #3d7a5c;
   --bar-track: #e6e0d4;
   --success: #1f6b45;
+  --swatch-default: #1f4d3a;
+  --swatch-orange: #9a3412;
   --shadow: 0 1px 0 rgba(28, 26, 22, 0.04);
   --radius: 12px;
   --max: 1120px;
@@ -31,6 +33,8 @@
     --bar: #7eae94;
     --bar-track: #2a2621;
     --success: #8fbfa4;
+    --swatch-default: #8fbfa4;
+    --swatch-orange: #fb923c;
     --shadow: none;
   }
 }
@@ -117,23 +121,36 @@ a { color: var(--accent); }
 
 .theme-picker {
   display: inline-flex;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  overflow: hidden;
+  align-items: center;
+  gap: 8px;
 }
 
 .theme-picker button {
-  border: 0;
-  border-radius: 0;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 999px;
   background: transparent;
-  padding: 6px 10px;
-  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .theme-picker button[aria-pressed="true"] {
-  background: var(--fill);
-  color: var(--fill-text);
+  border-color: var(--text);
 }
+
+.theme-swatch {
+  display: block;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 1px rgba(28, 26, 22, 0.18);
+}
+
+.theme-swatch-default { background: var(--swatch-default); }
+.theme-swatch-orange { background: var(--swatch-orange); }
 
 .site-nav a {
   color: var(--muted);
