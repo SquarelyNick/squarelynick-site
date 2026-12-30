@@ -5,16 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nick's Game Rankings</title>
   <meta name="description" content="Ranked single-player games, from favorites down.">
+  <script>
+    try {
+      if (localStorage.getItem("squarelynick-theme") === "orange") {
+        document.documentElement.setAttribute("data-theme", "orange");
+      }
+    } catch (err) {}
+  </script>
   <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="/">SquarelyNick</a>
-    <nav class="site-nav" aria-label="Site">
-      <a href="/">Home</a>
-      <a href="/backlog/">Backlog</a>
-      <a href="/rankings/" aria-current="page">Rankings</a>
-    </nav>
+    <div class="header-tools">
+      <nav class="site-nav" aria-label="Site">
+        <a href="/">Home</a>
+        <a href="/backlog/">Backlog</a>
+        <a href="/rankings/" aria-current="page">Rankings</a>
+      </nav>
+      <div class="theme-picker" role="group" aria-label="Color theme">
+        <button type="button" data-theme-choice="default" aria-pressed="true">Default</button>
+        <button type="button" data-theme-choice="orange" aria-pressed="false">Orange</button>
+      </div>
+    </div>
   </header>
   <main class="wrap" id="app">
     <h1>Nick's Game Rankings</h1>
@@ -77,6 +90,7 @@
     </section>
     <a class="back-to-top" href="#rankings">Back to top</a>
   </main>
+  <script src="/js/theme.js"></script>
   <script src="/js/rankings.js"></script>
 </body>
 </html>

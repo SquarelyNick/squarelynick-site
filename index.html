@@ -5,16 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SquarelyNick</title>
   <meta name="description" content="Playing through a backlog of games, one stream at a time.">
+  <script>
+    try {
+      if (localStorage.getItem("squarelynick-theme") === "orange") {
+        document.documentElement.setAttribute("data-theme", "orange");
+      }
+    } catch (err) {}
+  </script>
   <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="/">SquarelyNick</a>
-    <nav class="site-nav" aria-label="Site">
-      <a href="/" aria-current="page">Home</a>
-      <a href="/backlog/">Backlog</a>
-      <a href="/rankings/">Rankings</a>
-    </nav>
+    <div class="header-tools">
+      <nav class="site-nav" aria-label="Site">
+        <a href="/" aria-current="page">Home</a>
+        <a href="/backlog/">Backlog</a>
+        <a href="/rankings/">Rankings</a>
+      </nav>
+      <div class="theme-picker" role="group" aria-label="Color theme">
+        <button type="button" data-theme-choice="default" aria-pressed="true">Default</button>
+        <button type="button" data-theme-choice="orange" aria-pressed="false">Orange</button>
+      </div>
+    </div>
   </header>
   <main class="wrap home">
     <h1>SquarelyNick</h1>
@@ -24,5 +37,6 @@
       <a href="/rankings/">Rankings</a>
     </nav>
   </main>
+  <script src="/js/theme.js"></script>
 </body>
 </html>

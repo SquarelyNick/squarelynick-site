@@ -1,4 +1,5 @@
-const STATUSES = ["Backlog", "Playing", "Beaten", "Dropped"];
+const UNFINISHED_STATUSES = ["Backlog", "Playing"];
+const CLEARED_STATUSES = ["Beaten", "Dropped"];
 
 function escapeHtml(value) {
   return String(value)
@@ -19,7 +20,7 @@ function isCleared(game) {
 }
 
 function details(game) {
-  return [game.genre, game.platform, game.hours === null ? "" : game.hours + " hours"].filter(Boolean).join(" · ");
+  return [game.genre, game.platform, game.hours === null ? "" : "approx. " + game.hours + " hours"].filter(Boolean).join(" · ");
 }
 
 function dash(value) {
@@ -28,7 +29,18 @@ function dash(value) {
 
 function statusHtml(game) {
   const text = escapeHtml(game.status);
-  return game.status === "Beaten" ? `<span class="status-beaten">${text}</span>` : text;
+  if (game.status === "Beaten") return `<span class="status-beaten">${text}</span>`;
+  if (game.status === "Dropped") return `<span class="status-dropped">${text}</span>`;
+  return text;
+}
+
+function formatHoursLeft(games) {
+  const unfinished = games.filter((g) => !isCleared(g));
+  const known = unfinished.filter((g) => g.hours !== null);
+  const sum = known.reduce((total, g) => total + g.hours, 0);
+  const rounded = Math.round(sum);
+  const prefix = known.length < unfinished.length ? "~" : "";
+  return prefix + rounded.toLocaleString("en-US");
 }
 
 function renderBars(el, rows) {
@@ -66,7 +78,7 @@ async function main() {
   const platforms = tally(games.map((g) => g.platform || "Not listed"));
 
   document.getElementById("summary").textContent =
-    "Follow along as I work through " + games.length + " games on stream starting in 2027.";
+    "Follow along as I work through my backlog on stream starting in 2027.";
 
   const beaten = games.filter((g) => g.status === "Beaten").length;
   const dropped = games.filter((g) => g.status === "Dropped").length;
@@ -76,21 +88,14 @@ async function main() {
   const next = upNextTitles
     .map((title) => games.find((g) => g.title === title))
     .filter(Boolean);
-  const totalHours = games.reduce((sum, g) => sum + (g.hours ?? 0), 0);
-  const knownHours = games.filter((g) => g.hours !== null).length;
-
-  document.getElementById("cleared").textContent = "Cleared " + cleared + " / " + games.length;
-  const bar = document.querySelector(".progress");
-  bar.setAttribute("aria-valuemax", String(games.length));
-  bar.setAttribute("aria-valuenow", String(cleared));
-  document.getElementById("progress-fill").style.width =
-    (games.length ? (cleared / games.length) * 100 : 0) + "%";
+  const unfinished = games.filter((g) => !isCleared(g));
+  const knownUnfinishedHours = unfinished.filter((g) => g.hours !== null).length;
+  const missingUnfinishedHours = unfinished.length - knownUnfinishedHours;
 
   document.getElementById("metrics").innerHTML = [
-    [beaten, "Beaten", ""],
-    [dropped, "Dropped", ""],
-    [playing.length, "Playing", ""],
-    [remaining, "Remaining", "Includes games currently being played"],
+    [remaining, "On the backlog", playing.length ? playing.length + " now playing" : "Games still to play"],
+    [cleared, "Cleared", beaten + " beaten · " + dropped + " dropped"],
+    [formatHoursLeft(games), "Hours left", missingUnfinishedHours ? "Approx. total; some games have no estimate" : "Approx. hours for unfinished games"],
   ].map(([value, label, detail]) => `
     <div class="metric">
       <strong>${value}</strong>
@@ -129,10 +134,6 @@ async function main() {
     ["All", "All genres"],
     ...genres.map(([name, n]) => [name, name + " (" + n + ")"]),
   ]);
-  fillSelect(document.getElementById("status"), [
-    ["All", "All statuses"],
-    ...STATUSES.map((s) => [s, s]),
-  ]);
   fillSelect(document.getElementById("platform"), [
     ["All", "All platforms"],
     ...platforms.map(([name]) => [name, name]),
@@ -140,6 +141,8 @@ async function main() {
 
   renderBars(document.getElementById("genre-bars"), genres);
   renderBars(document.getElementById("platform-bars"), platforms);
+  const knownHours = games.filter((g) => g.hours !== null).length;
+  const totalHours = games.reduce((sum, g) => sum + (g.hours ?? 0), 0);
   document.getElementById("hours-note").textContent =
     "The " + knownHours + " games with a time estimate add up to approximately " +
     totalHours.toLocaleString("en-US") + " hours.";
@@ -150,7 +153,7 @@ async function main() {
     status: "All",
     platform: "All",
     sort: "default",
-    view: "list",
+    list: "unfinished",
   };
 
   const queryEl = document.getElementById("query");
@@ -160,14 +163,32 @@ async function main() {
   const sortEl = document.getElementById("sort");
   const resetEl = document.getElementById("reset");
 
+  function statusesForList() {
+    return state.list === "cleared" ? CLEARED_STATUSES : UNFINISHED_STATUSES;
+  }
+
+  function fillStatusSelect() {
+    const allowed = statusesForList();
+    if (state.status !== "All" && !allowed.includes(state.status)) state.status = "All";
+    fillSelect(statusEl, [
+      ["All", state.list === "cleared" ? "All cleared" : "All unfinished"],
+      ...allowed.map((s) => [s, s]),
+    ]);
+    statusEl.value = state.status;
+  }
+
+  function listGames() {
+    return games.filter((g) => state.list === "cleared" ? isCleared(g) : !isCleared(g));
+  }
+
   function filteredGames() {
     const q = state.query.trim().toLowerCase();
-    const list = games.filter((g) => {
+    const list = listGames().filter((g) => {
       if (state.genre !== "All" && g.genre !== state.genre) return false;
       if (state.status !== "All" && g.status !== state.status) return false;
       if (state.platform !== "All" && (g.platform || "Not listed") !== state.platform) return false;
       if (!q) return true;
-      return [g.title, g.genre, g.platform, g.status, g.verdict, g.rating, g.recommendation]
+      return [g.title, g.genre, g.platform, g.status, g.rating]
         .some((v) => String(v).toLowerCase().includes(q));
     });
     const copy = list.slice();
@@ -178,54 +199,42 @@ async function main() {
   }
 
   function renderTable() {
+    const pool = listGames();
     const filtered = filteredGames();
     const active = state.query !== "" || state.genre !== "All" || state.status !== "All" || state.platform !== "All";
     resetEl.hidden = !active;
+    const listLabel = state.list === "cleared" ? "cleared" : "unfinished";
     document.getElementById("showing").textContent =
-      "Showing " + filtered.length + " of " + games.length + " games.";
+      "Showing " + filtered.length + " of " + pool.length + " " + listLabel + " games.";
 
     const wrap = document.getElementById("table-wrap");
     if (!filtered.length) {
-      wrap.innerHTML = "";
+      wrap.innerHTML = `<p class="empty-list">${
+        pool.length
+          ? "No games match these filters."
+          : state.list === "cleared"
+            ? "No games have been cleared yet."
+            : "No unfinished games are on the list."
+      }</p>`;
       return;
     }
 
-    if (state.view === "list") {
-      wrap.innerHTML = `<table>
-        <thead><tr>
-          <th>Game</th><th>Genre</th><th>Platform</th><th class="num">Hours</th>
-          <th>Status</th><th>Verdict</th><th class="num">Rating</th>
-        </tr></thead>
-        <tbody>
-          ${filtered.map((g) => `<tr>
-            <td>${escapeHtml(g.title)}</td>
-            <td>${escapeHtml(g.genre)}</td>
-            <td>${g.platform ? escapeHtml(g.platform) : "—"}</td>
-            <td class="num">${g.hours === null ? "—" : g.hours}</td>
-            <td>${statusHtml(g)}</td>
-            <td>${dash(g.verdict)}</td>
-            <td class="num">${dash(g.rating)}</td>
-          </tr>`).join("")}
-        </tbody>
-      </table>`;
-    } else {
-      wrap.innerHTML = `<table>
-        <thead><tr>
-          <th>Game</th><th>Genre</th><th>Status</th><th>Verdict</th>
-          <th class="num">Rating</th><th>Who should play</th>
-        </tr></thead>
-        <tbody>
-          ${filtered.map((g) => `<tr>
-            <td>${escapeHtml(g.title)}</td>
-            <td>${escapeHtml(g.genre)}</td>
-            <td>${statusHtml(g)}</td>
-            <td>${dash(g.verdict)}</td>
-            <td class="num">${dash(g.rating)}</td>
-            <td>${dash(g.recommendation)}</td>
-          </tr>`).join("")}
-        </tbody>
-      </table>`;
-    }
+    wrap.innerHTML = `<table>
+      <thead><tr>
+        <th>Game</th><th>Genre</th><th>Platform</th><th class="num">Approx. Hours</th>
+        <th>Status</th><th class="num">Rating</th>
+      </tr></thead>
+      <tbody>
+        ${filtered.map((g) => `<tr>
+          <td>${escapeHtml(g.title)}</td>
+          <td>${escapeHtml(g.genre)}</td>
+          <td>${g.platform ? escapeHtml(g.platform) : "—"}</td>
+          <td class="num">${g.hours === null ? "—" : g.hours}</td>
+          <td>${statusHtml(g)}</td>
+          <td class="num">${dash(g.rating)}</td>
+        </tr>`).join("")}
+      </tbody>
+    </table>`;
   }
 
   queryEl.addEventListener("input", () => { state.query = queryEl.value; renderTable(); });
@@ -244,16 +253,18 @@ async function main() {
     platformEl.value = "All";
     renderTable();
   });
-  document.querySelectorAll(".segmented button").forEach((btn) => {
+  document.querySelectorAll("[data-list]").forEach((btn) => {
     btn.addEventListener("click", () => {
-      state.view = btn.dataset.view;
-      document.querySelectorAll(".segmented button").forEach((other) => {
+      state.list = btn.dataset.list;
+      document.querySelectorAll("[data-list]").forEach((other) => {
         other.setAttribute("aria-pressed", other === btn ? "true" : "false");
       });
+      fillStatusSelect();
       renderTable();
     });
   });
 
+  fillStatusSelect();
   renderTable();
 }
 

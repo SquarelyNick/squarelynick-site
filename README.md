@@ -40,9 +40,7 @@ Edit the JSON files and commit them to `main`. GitHub Pages will publish the new
       "genre": "RPG",
       "hours": 12,
       "status": "Backlog",
-      "verdict": "",
-      "rating": "",
-      "recommendation": ""
+      "rating": ""
     }
   ]
 }
@@ -52,15 +50,13 @@ Edit the JSON files and commit them to `main`. GitHub Pages will publish the new
 | --- | --- | --- |
 | `asOf` | string | Date shown under the progress metrics. |
 | `upNext` | string[] | Exact `title` values, in queue order. Games with `status` `"Playing"` appear under Now playing. |
-| `games` | object[] | Full backlog, in original list order. |
+| `games` | object[] | Full backlog, in original list order. Finished games stay on the list with status `"Beaten"` or `"Dropped"` until they are removed. |
 | `games[].title` | string | Exact game title. Used as the key for progress and Up next. |
 | `games[].platform` | string | Store or service. Use `""` when unknown; the page shows a dash and filters it as `Not listed`. |
 | `games[].genre` | string | Genre label. |
 | `games[].hours` | number or `null` | Approximate hours. Use `null` when unknown. |
-| `games[].status` | string | `"Backlog"`, `"Playing"`, `"Beaten"`, or `"Dropped"`. A game is cleared when it is Beaten or Dropped. |
-| `games[].verdict` | string | `""`, `"Beaten"`, `"Dropped"`, or `"Not for me"`. `"Not for me"` games use status `"Dropped"` and verdict `"Not for me"`. |
+| `games[].status` | string | `"Backlog"`, `"Playing"`, `"Beaten"`, or `"Dropped"`. A game is unfinished while it is Backlog or Playing. A game is cleared when it is Beaten or Dropped, including games that were not a good fit. |
 | `games[].rating` | string | Rating text, or `""` if none yet. |
-| `games[].recommendation` | string | Who should play it, or `""` if none yet. |
 
 ### `data/rankings.json`
 

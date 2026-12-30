@@ -5,16 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nick's Backlog Clear: 2027</title>
   <meta name="description" content="Follow along as I work through a backlog of games on stream starting in 2027.">
+  <script>
+    try {
+      if (localStorage.getItem("squarelynick-theme") === "orange") {
+        document.documentElement.setAttribute("data-theme", "orange");
+      }
+    } catch (err) {}
+  </script>
   <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="/">SquarelyNick</a>
-    <nav class="site-nav" aria-label="Site">
-      <a href="/">Home</a>
-      <a href="/backlog/" aria-current="page">Backlog</a>
-      <a href="/rankings/">Rankings</a>
-    </nav>
+    <div class="header-tools">
+      <nav class="site-nav" aria-label="Site">
+        <a href="/">Home</a>
+        <a href="/backlog/" aria-current="page">Backlog</a>
+        <a href="/rankings/">Rankings</a>
+      </nav>
+      <div class="theme-picker" role="group" aria-label="Color theme">
+        <button type="button" data-theme-choice="default" aria-pressed="true">Default</button>
+        <button type="button" data-theme-choice="orange" aria-pressed="false">Orange</button>
+      </div>
+    </div>
   </header>
   <main class="wrap" id="app">
     <h1>Nick's Backlog Clear: 2027</h1>
@@ -23,11 +36,7 @@
 
     <section class="section" id="progress">
       <h2>Progress</h2>
-      <p class="cleared" id="cleared">Cleared — / —</p>
-      <div class="progress" role="progressbar" aria-label="Backlog cleared" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0">
-        <span id="progress-fill" style="width:0%"></span>
-      </div>
-      <p>A game is cleared when I beat it or deliberately drop it, including games that turn out not to be for me. Every cleared game gets a verdict, a rating, and a note on who should play it.</p>
+      <p>A game stays on the list after I beat it or drop it. Cleared games show a status and a rating. I may clear finished games off the list at the end of the year.</p>
       <div class="metrics" id="metrics"></div>
       <p class="status-line" id="as-of"></p>
     </section>
@@ -47,12 +56,16 @@
     </section>
 
     <section class="section" id="games">
-      <h2>All games</h2>
+      <h2>Games</h2>
       <p class="caption">Play times are approximate. A dash means the information isn't available yet.</p>
+      <div class="segmented" role="group" aria-label="Game list">
+        <button type="button" data-list="unfinished" aria-pressed="true">On the backlog</button>
+        <button type="button" data-list="cleared" aria-pressed="false">Cleared</button>
+      </div>
       <div class="filters">
         <div class="field grow">
           <label for="query">Search</label>
-          <input id="query" type="search" placeholder="Search games, genres, or verdicts" autocomplete="off">
+          <input id="query" type="search" placeholder="Search games, genres, or ratings" autocomplete="off">
         </div>
         <div class="field">
           <label for="genre">Genre</label>
@@ -77,10 +90,6 @@
         </div>
         <button type="button" id="reset" hidden>Reset</button>
       </div>
-      <div class="segmented" role="group" aria-label="Table view">
-        <button type="button" data-view="list" aria-pressed="true">Game details</button>
-        <button type="button" data-view="verdicts" aria-pressed="false">Verdicts</button>
-      </div>
       <p class="muted" id="showing"></p>
       <div class="table-wrap" id="table-wrap"></div>
     </section>
@@ -101,6 +110,7 @@
     </section>
     <a class="back-to-top" href="#progress">Back to top</a>
   </main>
+  <script src="/js/theme.js"></script>
   <script src="/js/backlog.js"></script>
 </body>
 </html>
