@@ -12,7 +12,7 @@
       }
     } catch (err) {}
   </script>
-  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/styles.css?v=20261230-2">
 </head>
 <body>
   <header class="site-header">
@@ -24,8 +24,12 @@
         <a href="/rankings/">Rankings</a>
       </nav>
       <div class="theme-picker" role="group" aria-label="Color theme">
-        <button type="button" data-theme-choice="default" aria-pressed="true">Default</button>
-        <button type="button" data-theme-choice="orange" aria-pressed="false">Orange</button>
+        <button type="button" data-theme-choice="default" aria-pressed="true" aria-label="Default color" title="Default color">
+          <span class="theme-swatch theme-swatch-default" aria-hidden="true"></span>
+        </button>
+        <button type="button" data-theme-choice="orange" aria-pressed="false" aria-label="Orange color" title="Orange color">
+          <span class="theme-swatch theme-swatch-orange" aria-hidden="true"></span>
+        </button>
       </div>
     </div>
   </header>
@@ -37,6 +41,6 @@
       <a href="/rankings/">Rankings</a>
     </nav>
   </main>
-  <script src="/js/theme.js"></script>
+  <script src="/js/theme.js?v=20261230-2"></script>
 </body>
 </html>
