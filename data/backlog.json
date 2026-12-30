@@ -1,0 +1,1836 @@
+{
+  "asOf": "December 29, 2026",
+  "upNext": [],
+  "games": [
+    {
+      "title": "1000xRESIST",
+      "platform": "Steam",
+      "genre": "RPG",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "AILA",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Alien Isolation",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 20,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Alone With You",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 7,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Anger Foot",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Astral Ascent",
+      "platform": "Epic",
+      "genre": "Action Platformer",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Beacon Pines",
+      "platform": "Epic",
+      "genre": "Visual Novel",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Beast of Reincarnation",
+      "platform": "XGP",
+      "genre": "Action RPG",
+      "hours": 25,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Betrayer",
+      "platform": "GoG",
+      "genre": "Horror",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Between Time: Escape Room",
+      "platform": "GoG",
+      "genre": "Puzzle",
+      "hours": 4,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Blake Stone: Aliens of Gold",
+      "platform": "Steam",
+      "genre": "FPS - Old",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Blasphemous",
+      "platform": "Steam",
+      "genre": "Action Platformer",
+      "hours": 20,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Blasphemous 2",
+      "platform": "Steam",
+      "genre": "Action Platformer",
+      "hours": 20,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Bloodstained: Ritual of the Night",
+      "platform": "Epic",
+      "genre": "Action Platformer",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Bloodthief",
+      "platform": "Steam",
+      "genre": "FPS - Parkour",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Bramble: The Mountain King",
+      "platform": "Steam",
+      "genre": "Adventure",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Bulletstorm",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Buried Stars",
+      "platform": "Epic",
+      "genre": "Visual Novel",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Call of Juarez Gunslinger",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Call of the Elder Gods",
+      "platform": "XGP",
+      "genre": "Puzzle",
+      "hours": 7,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Carrion",
+      "platform": "Steam",
+      "genre": "Action Platformer",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Cat Named Mojave",
+      "platform": "Epic",
+      "genre": "Horror",
+      "hours": 3,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Chernobylite",
+      "platform": "Steam",
+      "genre": "Action Survival",
+      "hours": 20,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Clive Barker's Hellraiser: Revival",
+      "platform": "",
+      "genre": "Horror",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Conarium",
+      "platform": "GoG",
+      "genre": "Horror",
+      "hours": 5,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Constance",
+      "platform": "Steam",
+      "genre": "Action Platformer",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Control Resonant",
+      "platform": "Steam",
+      "genre": "Adventure",
+      "hours": 30,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Creaks",
+      "platform": "Steam",
+      "genre": "Puzzle",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Crisol: Theater of Idols",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "CrossCode",
+      "platform": "Steam",
+      "genre": "Action - 2D",
+      "hours": 50,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Cruelty Squad",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Crysis",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Crysis 2",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Crysis 3",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "CurseMark",
+      "platform": "Steam",
+      "genre": "Action - Roguelike",
+      "hours": 20,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Cyclones",
+      "platform": "GoG",
+      "genre": "FPS - Old",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Dave The Diver",
+      "platform": "Steam",
+      "genre": "Adventure",
+      "hours": 30,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Dead Space",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Dear Esther",
+      "platform": "Steam",
+      "genre": "Exploration",
+      "hours": 2,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Deliver Us Mars",
+      "platform": "Epic",
+      "genre": "Adventure",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Deponia",
+      "platform": "Steam",
+      "genre": "Puzzle",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Derelikt",
+      "platform": "Steam",
+      "genre": "Action Survival",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Detroit: Become Human",
+      "platform": "Steam",
+      "genre": "Cinematic Story",
+      "hours": 16,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Dimhaven - The Lost Source",
+      "platform": "",
+      "genre": "Puzzle",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Doom 1",
+      "platform": "GoG",
+      "genre": "FPS - Old",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Doom 2",
+      "platform": "GoG",
+      "genre": "FPS - Old",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Doom 3",
+      "platform": "XGP",
+      "genre": "FPS",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Doom 64",
+      "platform": "XGP",
+      "genre": "FPS - Old",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Doomblade",
+      "platform": "Epic",
+      "genre": "Action Platformer",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Dungeons of Hinterberg",
+      "platform": "Steam",
+      "genre": "Adventure",
+      "hours": 20,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Dusk",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Eastern Exorcist",
+      "platform": "Epic",
+      "genre": "Action Platformer",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Escape Academy",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 5,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Escape Academy 2",
+      "platform": "XGP",
+      "genre": "Puzzle",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Eternal Threads",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Fear 1",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Fear 2",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Fear 3",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Fear the Spotlight",
+      "platform": "Epic",
+      "genre": "Horror",
+      "hours": 5,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Final Doom",
+      "platform": "GoG",
+      "genre": "FPS - Old",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Final Fantasy VII Rebirth",
+      "platform": "Steam",
+      "genre": "RPG",
+      "hours": 80,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Final Fantasy VII Remake Intergrade",
+      "platform": "Steam",
+      "genre": "RPG",
+      "hours": 60,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Flesh Made Fear",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Forgive Me Father",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Forgive Me Father 2",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Framed Collection",
+      "platform": "GoG",
+      "genre": "Puzzle",
+      "hours": 3,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Gears of War E-Day",
+      "platform": "XGP",
+      "genre": "Action - Shooter",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Ghostrunner",
+      "platform": "Epic",
+      "genre": "FPS - Parkour",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Ghostrunner 2",
+      "platform": "Epic",
+      "genre": "FPS - Parkour",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Gravity Circuit",
+      "platform": "Steam",
+      "genre": "Action Platformer",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Halo Campaign Evolved",
+      "platform": "XGP",
+      "genre": "FPS",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Happy's Humble Burger Farm",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Heavy Rain",
+      "platform": "Steam",
+      "genre": "Cinematic Story",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Hell is Us",
+      "platform": "Steam",
+      "genre": "Action Adventure",
+      "hours": 25,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Heretic & Hexen",
+      "platform": "XGP",
+      "genre": "FPS - Old",
+      "hours": 40,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Hiveswap Friendsim",
+      "platform": "GoG",
+      "genre": "Visual Novel",
+      "hours": 5,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Hotline Miami",
+      "platform": "Steam",
+      "genre": "Action - 2D",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Hotline Miami 2",
+      "platform": "Steam",
+      "genre": "Action - 2D",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Huntdown",
+      "platform": "Steam",
+      "genre": "Action - 2D",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "I have No Mouth, and I must Scream",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 7,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Indika",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 5,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Killer Frequency",
+      "platform": "Steam",
+      "genre": "Exploration",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Look Outside",
+      "platform": "Steam",
+      "genre": "RPG",
+      "hours": 20,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Luna Abyss",
+      "platform": "XGP",
+      "genre": "FPS",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Lure of the Temptress",
+      "platform": "GoG",
+      "genre": "Puzzle",
+      "hours": 4,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Luto",
+      "platform": "Epic",
+      "genre": "Horror",
+      "hours": 5,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Manifold Garden",
+      "platform": "Steam",
+      "genre": "Puzzle",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Mars: War Logs",
+      "platform": "Steam",
+      "genre": "RPG",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Memoria",
+      "platform": "GoG",
+      "genre": "Puzzle",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Metal Eden",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Mindcop",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 5,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Mio: Memories in Orbit",
+      "platform": "Steam",
+      "genre": "Action Platformer",
+      "hours": 20,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "MOLE",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 4,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Moonlighter",
+      "platform": "Steam",
+      "genre": "Action - Roguelike",
+      "hours": 20,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Moonrise Fall",
+      "platform": "Steam",
+      "genre": "Exploration",
+      "hours": 4,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Mortal Shell",
+      "platform": "Epic",
+      "genre": "Souls-Like",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Mortal Shell 2",
+      "platform": "",
+      "genre": "Souls-Like",
+      "hours": 30,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Mouthwashing",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 3,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Mystic Academy: Escape Room",
+      "platform": "GoG",
+      "genre": "Puzzle",
+      "hours": 3,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Neon White",
+      "platform": "Steam",
+      "genre": "FPS - Parkour",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Nightmare Reaper",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 25,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Nine Sols",
+      "platform": "XGP",
+      "genre": "Action Platformer",
+      "hours": 25,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Ninja Gaiden 4",
+      "platform": "XGP",
+      "genre": "Action - 3D",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Ninja Gaiden Ragebound",
+      "platform": "XGP",
+      "genre": "Action Platformer",
+      "hours": 7,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Nocturnal",
+      "platform": "Steam",
+      "genre": "Action Platformer",
+      "hours": 3,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Observer: System Redux",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Onimusha: Way of the Sword",
+      "platform": "",
+      "genre": "Action - 3D",
+      "hours": 30,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Painkiller",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Paperhead",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 5,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Paradise Killer",
+      "platform": "GoG",
+      "genre": "Visual Novel",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Project Warlock",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Project Warlock 2",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Pseudoregalia",
+      "platform": "Steam",
+      "genre": "Action Adventure",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Pyramids and Aliens: Escape Room",
+      "platform": "GoG",
+      "genre": "Puzzle",
+      "hours": 4,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Queen's Domain",
+      "platform": "Steam",
+      "genre": "RPG",
+      "hours": 40,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Quern - Undying Thoughts",
+      "platform": "Steam",
+      "genre": "Puzzle",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Regular Factory: Escape Room",
+      "platform": "GoG",
+      "genre": "Puzzle",
+      "hours": 3,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Republique",
+      "platform": "Steam",
+      "genre": "Adventure",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Resident Evil 0",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Resident Evil 1",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Resident Evil 2",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Resident Evil 3",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Resident Evil 4",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 20,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Resident Evil 5",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Resident Evil 6",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 25,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Resident Evil 7 BioHazard",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Resident Evil 8 Village",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Resident Evil 9 Requiem",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Retrospace",
+      "platform": "Steam",
+      "genre": "Immersive Sim",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Rivage",
+      "platform": "Steam",
+      "genre": "Puzzle",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Routine",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Severed Steel",
+      "platform": "Epic",
+      "genre": "FPS",
+      "hours": 5,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Shinobi: Art of Vengeance",
+      "platform": "Steam",
+      "genre": "Action Platformer",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Silent Hill F",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Silent Hill: Townfall",
+      "platform": "",
+      "genre": "Adventure",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Sorry We're Closed",
+      "platform": "Epic",
+      "genre": "Horror",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Space Grunts",
+      "platform": "GoG",
+      "genre": "Action - Roguelike",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Space Grunts 2",
+      "platform": "GoG",
+      "genre": "Action - Roguelike",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Sprawl",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Sprawl Zero",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Stalker 2: Heart of Chornobyl",
+      "platform": "",
+      "genre": "Action Survival",
+      "hours": 60,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Steelrising",
+      "platform": "Epic",
+      "genre": "Action RPG",
+      "hours": 20,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Still There",
+      "platform": "GoG",
+      "genre": "Puzzle",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Still Wakes the Deep",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Stonemachia",
+      "platform": "Steam",
+      "genre": "Souls-Like",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Strange Antiquities",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Strange Horticulture",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Super Meat Boy 3D",
+      "platform": "XGP",
+      "genre": "Action Platformer",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Supraworld",
+      "platform": "",
+      "genre": "Adventure",
+      "hours": null,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The 7th Guest Remake",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The Blood of Dawnwalker",
+      "platform": "",
+      "genre": "RPG",
+      "hours": 30,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The Bookwalker",
+      "platform": "Steam",
+      "genre": "Action Platformer",
+      "hours": 7,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The Entropy Centre",
+      "platform": "Steam",
+      "genre": "Puzzle",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The First Berserker Khazan",
+      "platform": "Steam",
+      "genre": "Adventure",
+      "hours": 40,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The House of Da Vinci",
+      "platform": "Steam",
+      "genre": "Puzzle",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The House of Da Vinci 2",
+      "platform": "Steam",
+      "genre": "Puzzle",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The Incident at Galley House",
+      "platform": "",
+      "genre": "Puzzle",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The Invincible",
+      "platform": "Steam",
+      "genre": "Exploration",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The Lantern of the Laughless Saint",
+      "platform": "Steam",
+      "genre": "RPG",
+      "hours": 30,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The Last Campfire",
+      "platform": "Steam",
+      "genre": "Adventure",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The Life and Suffering of Sir Brante",
+      "platform": "Steam",
+      "genre": "RPG",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The Messenger",
+      "platform": "Steam",
+      "genre": "Action Platformer",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The Red Lantern",
+      "platform": "Steam",
+      "genre": "Adventure",
+      "hours": 5,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The Seance of Blake Manor",
+      "platform": "Steam",
+      "genre": "Puzzle",
+      "hours": 20,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The Seven Enchantments",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 5,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The Sinking City",
+      "platform": "Steam",
+      "genre": "Adventure",
+      "hours": 25,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The Sinking City 2",
+      "platform": "",
+      "genre": "Adventure",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The Technomancer",
+      "platform": "Steam",
+      "genre": "RPG",
+      "hours": 20,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "The Ultimate Doom",
+      "platform": "GoG",
+      "genre": "FPS - Old",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Threshold",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 2,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Timelie",
+      "platform": "Steam",
+      "genre": "Puzzle Platformer",
+      "hours": 6,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Total Chaos",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Trepang2",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 8,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Turbo Overkill",
+      "platform": "Steam",
+      "genre": "FPS - Parkour",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Ultrakill",
+      "platform": "Steam",
+      "genre": "FPS - Parkour",
+      "hours": 15,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Valor Mortis",
+      "platform": "XGP",
+      "genre": "Souls-Like",
+      "hours": 20,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Vampyr",
+      "platform": "Steam",
+      "genre": "RPG",
+      "hours": 25,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Viewfinder",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 5,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Voidwrought",
+      "platform": "Epic",
+      "genre": "Action Platformer",
+      "hours": 12,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Weakless",
+      "platform": "GoG",
+      "genre": "Puzzle Platformer",
+      "hours": 3,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Well Dweller",
+      "platform": "XGP",
+      "genre": "Action Platformer",
+      "hours": 10,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Wo Long: Fallen Dynasty",
+      "platform": "XGP",
+      "genre": "Souls-Like",
+      "hours": 30,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    },
+    {
+      "title": "Wuchang: Fallen Feathers",
+      "platform": "XGP",
+      "genre": "Souls-Like",
+      "hours": 35,
+      "status": "Backlog",
+      "verdict": "",
+      "rating": "",
+      "recommendation": ""
+    }
+  ]
+}

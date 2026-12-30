@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nick's Backlog Clear: 2027</title>
+  <meta name="description" content="Follow along as I work through a backlog of games on stream starting in 2027.">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">SquarelyNick</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="/">Home</a>
+      <a href="/backlog/" aria-current="page">Backlog</a>
+      <a href="/rankings/">Rankings</a>
+    </nav>
+  </header>
+  <main class="wrap" id="app">
+    <h1>Nick's Backlog Clear: 2027</h1>
+    <p class="lede" id="summary">Follow along as I work through a backlog of games on stream starting in 2027.</p>
+    <p class="error" id="load-error" hidden>The backlog data could not be loaded.</p>
+
+    <section class="section" id="progress">
+      <h2>Progress</h2>
+      <p class="cleared" id="cleared">Cleared — / —</p>
+      <div class="progress" role="progressbar" aria-label="Backlog cleared" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0">
+        <span id="progress-fill" style="width:0%"></span>
+      </div>
+      <p>A game is cleared when I beat it or deliberately drop it, including games that turn out not to be for me. Every cleared game gets a verdict, a rating, and a note on who should play it.</p>
+      <div class="metrics" id="metrics"></div>
+      <p class="status-line" id="as-of"></p>
+    </section>
+
+    <section class="section" id="current">
+      <h2>Now playing and up next</h2>
+      <div class="split">
+        <div class="card">
+          <h3>Now playing</h3>
+          <div id="now-playing"></div>
+        </div>
+        <div class="card">
+          <h3>Up next</h3>
+          <div id="up-next"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="games">
+      <h2>All games</h2>
+      <p class="caption">Play times are approximate. A dash means the information isn't available yet.</p>
+      <div class="filters">
+        <div class="field grow">
+          <label for="query">Search</label>
+          <input id="query" type="search" placeholder="Search games, genres, or verdicts" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="genre">Genre</label>
+          <select id="genre"></select>
+        </div>
+        <div class="field">
+          <label for="status">Status</label>
+          <select id="status"></select>
+        </div>
+        <div class="field">
+          <label for="platform">Platform</label>
+          <select id="platform"></select>
+        </div>
+        <div class="field">
+          <label for="sort">Sort</label>
+          <select id="sort">
+            <option value="default">Original order</option>
+            <option value="title">Title A–Z</option>
+            <option value="short">Shortest first</option>
+            <option value="long">Longest first</option>
+          </select>
+        </div>
+        <button type="button" id="reset" hidden>Reset</button>
+      </div>
+      <div class="segmented" role="group" aria-label="Table view">
+        <button type="button" data-view="list" aria-pressed="true">Game details</button>
+        <button type="button" data-view="verdicts" aria-pressed="false">Verdicts</button>
+      </div>
+      <p class="muted" id="showing"></p>
+      <div class="table-wrap" id="table-wrap"></div>
+    </section>
+
+    <section class="section" id="genres">
+      <h2>Games by genre</h2>
+      <div class="split">
+        <div class="card">
+          <h3>Genre</h3>
+          <div class="bars" id="genre-bars"></div>
+        </div>
+        <div class="card">
+          <h3>Platform</h3>
+          <div class="bars" id="platform-bars"></div>
+          <p class="muted" id="hours-note"></p>
+        </div>
+      </div>
+    </section>
+    <a class="back-to-top" href="#progress">Back to top</a>
+  </main>
+  <script src="/js/backlog.js"></script>
+</body>
+</html>

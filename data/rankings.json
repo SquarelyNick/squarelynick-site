@@ -1,0 +1,2433 @@
+{
+  "games": [
+    {
+      "game": "The Elder Scrolls III: Morrowind",
+      "yearPlayed": "2002",
+      "yearReleased": "2002",
+      "finished": "Yes",
+      "score": "10.0"
+    },
+    {
+      "game": "Mass Effect 2",
+      "yearPlayed": "2010",
+      "yearReleased": "2010",
+      "finished": "Yes",
+      "score": "9.9"
+    },
+    {
+      "game": "Bioshock Infinite",
+      "yearPlayed": "2013",
+      "yearReleased": "2013",
+      "finished": "Yes",
+      "score": "9.8"
+    },
+    {
+      "game": "Bioshock",
+      "yearPlayed": "2007",
+      "yearReleased": "2007",
+      "finished": "Yes",
+      "score": "9.8"
+    },
+    {
+      "game": "The Elder Scrolls V: Skyrim",
+      "yearPlayed": "2011",
+      "yearReleased": "2011",
+      "finished": "Yes",
+      "score": "9.7"
+    },
+    {
+      "game": "Clair Obscur: Expedition 33",
+      "yearPlayed": "2025",
+      "yearReleased": "2025",
+      "finished": "Yes",
+      "score": "9.7"
+    },
+    {
+      "game": "Elden Ring",
+      "yearPlayed": "2022",
+      "yearReleased": "2022",
+      "finished": "Yes",
+      "score": "9.7"
+    },
+    {
+      "game": "Crimson Desert",
+      "yearPlayed": "2026",
+      "yearReleased": "2026",
+      "finished": "No",
+      "score": "9.6"
+    },
+    {
+      "game": "Talos Principle",
+      "yearPlayed": "2014",
+      "yearReleased": "2014",
+      "finished": "Yes",
+      "score": "9.5"
+    },
+    {
+      "game": "Outer Wilds",
+      "yearPlayed": "2019",
+      "yearReleased": "2019",
+      "finished": "Yes",
+      "score": "9.5"
+    },
+    {
+      "game": "Deus Ex",
+      "yearPlayed": "2000",
+      "yearReleased": "2000",
+      "finished": "Yes",
+      "score": "9.5"
+    },
+    {
+      "game": "The Witcher 3",
+      "yearPlayed": "2015",
+      "yearReleased": "2015",
+      "finished": "Yes",
+      "score": "9.5"
+    },
+    {
+      "game": "Queen's Domain",
+      "yearPlayed": "2026",
+      "yearReleased": "2026",
+      "finished": "Yes",
+      "score": "9.5"
+    },
+    {
+      "game": "The Witness",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "Yes",
+      "score": "9.4"
+    },
+    {
+      "game": "God of War",
+      "yearPlayed": "2021",
+      "yearReleased": "2018",
+      "finished": "Yes",
+      "score": "9.4"
+    },
+    {
+      "game": "Fez",
+      "yearPlayed": "2012",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "9.3"
+    },
+    {
+      "game": "Geometry Wars 2",
+      "yearPlayed": "2008",
+      "yearReleased": "2008",
+      "finished": "Yes",
+      "score": "9.2"
+    },
+    {
+      "game": "The Last of Us",
+      "yearPlayed": "2013",
+      "yearReleased": "2013",
+      "finished": "Yes",
+      "score": "9.2"
+    },
+    {
+      "game": "Crackdown",
+      "yearPlayed": "2007",
+      "yearReleased": "2007",
+      "finished": "Yes",
+      "score": "9.1"
+    },
+    {
+      "game": "Titanfall 2",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "Yes",
+      "score": "9.1"
+    },
+    {
+      "game": "Prey",
+      "yearPlayed": "2017",
+      "yearReleased": "2017",
+      "finished": "Yes",
+      "score": "9.1"
+    },
+    {
+      "game": "Horizon Zero Dawn",
+      "yearPlayed": "2017",
+      "yearReleased": "2017",
+      "finished": "Yes",
+      "score": "9.0"
+    },
+    {
+      "game": "Saints Row the Third",
+      "yearPlayed": "2011",
+      "yearReleased": "2011",
+      "finished": "Yes",
+      "score": "9.0"
+    },
+    {
+      "game": "Lorelei and the Laser Eyes",
+      "yearPlayed": "2025",
+      "yearReleased": "2024",
+      "finished": "Yes",
+      "score": "9.0"
+    },
+    {
+      "game": "Phantom Blade Zero",
+      "yearPlayed": "2026",
+      "yearReleased": "2026",
+      "finished": "Yes",
+      "score": "9.0"
+    },
+    {
+      "game": "Dead Cells",
+      "yearPlayed": "2018",
+      "yearReleased": "2018",
+      "finished": "Yes",
+      "score": "8.9"
+    },
+    {
+      "game": "Halo 1",
+      "yearPlayed": "2002",
+      "yearReleased": "2001",
+      "finished": "Yes",
+      "score": "8.9"
+    },
+    {
+      "game": "Dishonored",
+      "yearPlayed": "2012",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "8.8"
+    },
+    {
+      "game": "Doom 2016",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "Yes",
+      "score": "8.7"
+    },
+    {
+      "game": "Hollow Knight",
+      "yearPlayed": "2018",
+      "yearReleased": "2018",
+      "finished": "No",
+      "score": "8.7"
+    },
+    {
+      "game": "Portal 2",
+      "yearPlayed": "2011",
+      "yearReleased": "2011",
+      "finished": "Yes",
+      "score": "8.6"
+    },
+    {
+      "game": "Super Meat Boy",
+      "yearPlayed": "2010",
+      "yearReleased": "2010",
+      "finished": "Yes",
+      "score": "8.6"
+    },
+    {
+      "game": "Uncharted 4",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "Yes",
+      "score": "8.6"
+    },
+    {
+      "game": "Control",
+      "yearPlayed": "2019",
+      "yearReleased": "2019",
+      "finished": "Yes",
+      "score": "8.5"
+    },
+    {
+      "game": "GTA 5",
+      "yearPlayed": "2015",
+      "yearReleased": "2014",
+      "finished": "Yes",
+      "score": "8.5"
+    },
+    {
+      "game": "Half Life",
+      "yearPlayed": "1998",
+      "yearReleased": "1998",
+      "finished": "Yes",
+      "score": "8.5"
+    },
+    {
+      "game": "Halo 3",
+      "yearPlayed": "2007",
+      "yearReleased": "2007",
+      "finished": "Yes",
+      "score": "8.5"
+    },
+    {
+      "game": "Star Wars Knights of the Old Republic",
+      "yearPlayed": "2003",
+      "yearReleased": "2003",
+      "finished": "Yes",
+      "score": "8.5"
+    },
+    {
+      "game": "Superhot",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "Yes",
+      "score": "8.5"
+    },
+    {
+      "game": "Supraland",
+      "yearPlayed": "2020",
+      "yearReleased": "2020",
+      "finished": "Yes",
+      "score": "8.5"
+    },
+    {
+      "game": "Megabonk",
+      "yearPlayed": "2025",
+      "yearReleased": "2025",
+      "finished": "Yes",
+      "score": "8.5"
+    },
+    {
+      "game": "Black Myth: Wukong",
+      "yearPlayed": "2025",
+      "yearReleased": "2024",
+      "finished": "Yes",
+      "score": "8.5"
+    },
+    {
+      "game": "Alan Wake",
+      "yearPlayed": "2010",
+      "yearReleased": "2010",
+      "finished": "Yes",
+      "score": "8.4"
+    },
+    {
+      "game": "Call of Duty: Modern Warfare 2",
+      "yearPlayed": "2009",
+      "yearReleased": "2009",
+      "finished": "Yes",
+      "score": "8.4"
+    },
+    {
+      "game": "Myst",
+      "yearPlayed": "1998",
+      "yearReleased": "1993",
+      "finished": "Yes",
+      "score": "8.4"
+    },
+    {
+      "game": "Super Mario Odyssey",
+      "yearPlayed": "2018",
+      "yearReleased": "2017",
+      "finished": "Yes",
+      "score": "8.4"
+    },
+    {
+      "game": "Talos Principle 2",
+      "yearPlayed": "2024",
+      "yearReleased": "2023",
+      "finished": "Yes",
+      "score": "8.4"
+    },
+    {
+      "game": "Call of The Sea",
+      "yearPlayed": "2020",
+      "yearReleased": "2020",
+      "finished": "Yes",
+      "score": "8.3"
+    },
+    {
+      "game": "The Turing Test",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "Yes",
+      "score": "8.3"
+    },
+    {
+      "game": "Tainted Grail: Fall of Avalon",
+      "yearPlayed": "2025",
+      "yearReleased": "2025",
+      "finished": "Yes",
+      "score": "8.3"
+    },
+    {
+      "game": "Stellar Blade",
+      "yearPlayed": "2026",
+      "yearReleased": "2025",
+      "finished": "Yes",
+      "score": "8.2"
+    },
+    {
+      "game": "Goldeneye",
+      "yearPlayed": "1997",
+      "yearReleased": "1997",
+      "finished": "Yes",
+      "score": "8.2"
+    },
+    {
+      "game": "Hades",
+      "yearPlayed": "2021",
+      "yearReleased": "2021",
+      "finished": "Yes",
+      "score": "8.2"
+    },
+    {
+      "game": "SOMA",
+      "yearPlayed": "2016",
+      "yearReleased": "2015",
+      "finished": "Yes",
+      "score": "8.2"
+    },
+    {
+      "game": "Cyberpunk 2077",
+      "yearPlayed": "2025",
+      "yearReleased": "2020",
+      "finished": "Yes",
+      "score": "8.2"
+    },
+    {
+      "game": "Deus Ex Human Revolution",
+      "yearPlayed": "2011",
+      "yearReleased": "2011",
+      "finished": "Yes",
+      "score": "8.1"
+    },
+    {
+      "game": "Metal Gear Solid 2",
+      "yearPlayed": "2001",
+      "yearReleased": "2001",
+      "finished": "Yes",
+      "score": "8.1"
+    },
+    {
+      "game": "Mirrors Edge",
+      "yearPlayed": "2009",
+      "yearReleased": "2008",
+      "finished": "Yes",
+      "score": "8.1"
+    },
+    {
+      "game": "Uncharted 2",
+      "yearPlayed": "2009",
+      "yearReleased": "2009",
+      "finished": "Yes",
+      "score": "8.1"
+    },
+    {
+      "game": "Antichamber",
+      "yearPlayed": "2013",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "8.0"
+    },
+    {
+      "game": "Bastion",
+      "yearPlayed": "2012",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "8.0"
+    },
+    {
+      "game": "Burnout Paradise",
+      "yearPlayed": "2008",
+      "yearReleased": "2008",
+      "finished": "Yes",
+      "score": "8.0"
+    },
+    {
+      "game": "Portal",
+      "yearPlayed": "2007",
+      "yearReleased": "2007",
+      "finished": "Yes",
+      "score": "8.0"
+    },
+    {
+      "game": "The Dig",
+      "yearPlayed": "1995",
+      "yearReleased": "1995",
+      "finished": "Yes",
+      "score": "8.0"
+    },
+    {
+      "game": "Silent Hill 2 Remake",
+      "yearPlayed": "2025",
+      "yearReleased": "2024",
+      "finished": "Yes",
+      "score": "8.0"
+    },
+    {
+      "game": "Batman Arkham City",
+      "yearPlayed": "2012",
+      "yearReleased": "2011",
+      "finished": "Yes",
+      "score": "7.9"
+    },
+    {
+      "game": "GTA 4",
+      "yearPlayed": "2008",
+      "yearReleased": "2008",
+      "finished": "Yes",
+      "score": "7.9"
+    },
+    {
+      "game": "Mass Effect",
+      "yearPlayed": "2007",
+      "yearReleased": "2007",
+      "finished": "Yes",
+      "score": "7.9"
+    },
+    {
+      "game": "Splinter Cell Chaos Theory",
+      "yearPlayed": "2005",
+      "yearReleased": "2005",
+      "finished": "Yes",
+      "score": "7.9"
+    },
+    {
+      "game": "Splinter Cell Pandora Tomorrow",
+      "yearPlayed": "2004",
+      "yearReleased": "2004",
+      "finished": "Yes",
+      "score": "7.9"
+    },
+    {
+      "game": "Call of Duty: Modern Warfare",
+      "yearPlayed": "2007",
+      "yearReleased": "2007",
+      "finished": "Yes",
+      "score": "7.8"
+    },
+    {
+      "game": "God of War: Ragnarok",
+      "yearPlayed": "2023",
+      "yearReleased": "2022",
+      "finished": "Yes",
+      "score": "7.8"
+    },
+    {
+      "game": "Half Life 2",
+      "yearPlayed": "2004",
+      "yearReleased": "2004",
+      "finished": "Yes",
+      "score": "7.8"
+    },
+    {
+      "game": "Silent Hill 2",
+      "yearPlayed": "2001",
+      "yearReleased": "2001",
+      "finished": "Yes",
+      "score": "7.8"
+    },
+    {
+      "game": "The Chronicles of Riddick",
+      "yearPlayed": "2004",
+      "yearReleased": "2004",
+      "finished": "Yes",
+      "score": "7.8"
+    },
+    {
+      "game": "The Elder Scrolls IV: Oblivion",
+      "yearPlayed": "2006",
+      "yearReleased": "2006",
+      "finished": "Yes",
+      "score": "7.8"
+    },
+    {
+      "game": "Animal Well",
+      "yearPlayed": "2024",
+      "yearReleased": "2024",
+      "finished": "No",
+      "score": "7.7"
+    },
+    {
+      "game": "Assassin's Creed 2",
+      "yearPlayed": "2010",
+      "yearReleased": "2009",
+      "finished": "Yes",
+      "score": "7.7"
+    },
+    {
+      "game": "Call of Duty: Modern Warfare 3",
+      "yearPlayed": "2011",
+      "yearReleased": "2011",
+      "finished": "Yes",
+      "score": "7.7"
+    },
+    {
+      "game": "Desync",
+      "yearPlayed": "2018",
+      "yearReleased": "2017",
+      "finished": "Yes",
+      "score": "7.7"
+    },
+    {
+      "game": "Deus Ex Mankind Divided",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "Yes",
+      "score": "7.7"
+    },
+    {
+      "game": "Saints Row IV",
+      "yearPlayed": "2013",
+      "yearReleased": "2013",
+      "finished": "Yes",
+      "score": "7.7"
+    },
+    {
+      "game": "Splinter Cell",
+      "yearPlayed": "2002",
+      "yearReleased": "2002",
+      "finished": "Yes",
+      "score": "7.7"
+    },
+    {
+      "game": "Black Mesa",
+      "yearPlayed": "2025",
+      "yearReleased": "2020",
+      "finished": "Yes",
+      "score": "7.7"
+    },
+    {
+      "game": "The Witcher 2",
+      "yearPlayed": "2013",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "7.7"
+    },
+    {
+      "game": "Doom Eternal",
+      "yearPlayed": "2020",
+      "yearReleased": "2020",
+      "finished": "Yes",
+      "score": "7.6"
+    },
+    {
+      "game": "Halo Reach",
+      "yearPlayed": "2010",
+      "yearReleased": "2010",
+      "finished": "Yes",
+      "score": "7.6"
+    },
+    {
+      "game": "Metal Gear Solid 4",
+      "yearPlayed": "2008",
+      "yearReleased": "2008",
+      "finished": "Yes",
+      "score": "7.6"
+    },
+    {
+      "game": "Silent Hill",
+      "yearPlayed": "2000",
+      "yearReleased": "1999",
+      "finished": "Yes",
+      "score": "7.6"
+    },
+    {
+      "game": "Assassin's Creed",
+      "yearPlayed": "2007",
+      "yearReleased": "2007",
+      "finished": "Yes",
+      "score": "7.5"
+    },
+    {
+      "game": "Astro Bot",
+      "yearPlayed": "2024",
+      "yearReleased": "2024",
+      "finished": "Yes",
+      "score": "7.5"
+    },
+    {
+      "game": "Mark of the Ninja",
+      "yearPlayed": "2013",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "7.5"
+    },
+    {
+      "game": "Syphon Filter",
+      "yearPlayed": "1999",
+      "yearReleased": "1999",
+      "finished": "Yes",
+      "score": "7.5"
+    },
+    {
+      "game": "Schedule I",
+      "yearPlayed": "2025",
+      "yearReleased": "2025",
+      "finished": "Yes",
+      "score": "7.5"
+    },
+    {
+      "game": "Gears of War",
+      "yearPlayed": "2006",
+      "yearReleased": "2006",
+      "finished": "Yes",
+      "score": "7.4"
+    },
+    {
+      "game": "GTA Vice City",
+      "yearPlayed": "2002",
+      "yearReleased": "2002",
+      "finished": "Yes",
+      "score": "7.4"
+    },
+    {
+      "game": "Halo ODST",
+      "yearPlayed": "2009",
+      "yearReleased": "2009",
+      "finished": "Yes",
+      "score": "7.4"
+    },
+    {
+      "game": "The Stanley Parable",
+      "yearPlayed": "2014",
+      "yearReleased": "2013",
+      "finished": "Yes",
+      "score": "7.4"
+    },
+    {
+      "game": "Assassin's Creed Brotherhood",
+      "yearPlayed": "2010",
+      "yearReleased": "2010",
+      "finished": "Yes",
+      "score": "7.3"
+    },
+    {
+      "game": "Far Cry 2",
+      "yearPlayed": "2009",
+      "yearReleased": "2008",
+      "finished": "Yes",
+      "score": "7.3"
+    },
+    {
+      "game": "GTA San Andreas",
+      "yearPlayed": "2005",
+      "yearReleased": "2004",
+      "finished": "Yes",
+      "score": "7.3"
+    },
+    {
+      "game": "Max Payne",
+      "yearPlayed": "2001",
+      "yearReleased": "2001",
+      "finished": "Yes",
+      "score": "7.3"
+    },
+    {
+      "game": "Sleeping Dogs",
+      "yearPlayed": "2013",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "7.3"
+    },
+    {
+      "game": "The Forgotten City",
+      "yearPlayed": "2021",
+      "yearReleased": "2021",
+      "finished": "Yes",
+      "score": "7.3"
+    },
+    {
+      "game": "Hogwarts Legacy",
+      "yearPlayed": "2025",
+      "yearReleased": "2023",
+      "finished": "Yes",
+      "score": "7.3"
+    },
+    {
+      "game": "Indiana Jones",
+      "yearPlayed": "2025",
+      "yearReleased": "2024",
+      "finished": "Yes",
+      "score": "7.3"
+    },
+    {
+      "game": "Hades 2",
+      "yearPlayed": "2026",
+      "yearReleased": "2025",
+      "finished": "No",
+      "score": "7.2"
+    },
+    {
+      "game": "Atomfall",
+      "yearPlayed": "2025",
+      "yearReleased": "2025",
+      "finished": "Yes",
+      "score": "7.2"
+    },
+    {
+      "game": "Assasin's Creed Black Flag",
+      "yearPlayed": "2013",
+      "yearReleased": "2013",
+      "finished": "Yes",
+      "score": "7.2"
+    },
+    {
+      "game": "Braid",
+      "yearPlayed": "2012",
+      "yearReleased": "2008",
+      "finished": "Yes",
+      "score": "7.2"
+    },
+    {
+      "game": "Condemned",
+      "yearPlayed": "2005",
+      "yearReleased": "2005",
+      "finished": "Yes",
+      "score": "7.2"
+    },
+    {
+      "game": "Gears of War 2",
+      "yearPlayed": "2008",
+      "yearReleased": "2008",
+      "finished": "Yes",
+      "score": "7.2"
+    },
+    {
+      "game": "Halo 2",
+      "yearPlayed": "2004",
+      "yearReleased": "2004",
+      "finished": "Yes",
+      "score": "7.2"
+    },
+    {
+      "game": "Mario 64",
+      "yearPlayed": "2004",
+      "yearReleased": "2004",
+      "finished": "Yes",
+      "score": "7.2"
+    },
+    {
+      "game": "Metro 2033",
+      "yearPlayed": "2012",
+      "yearReleased": "2010",
+      "finished": "Yes",
+      "score": "7.2"
+    },
+    {
+      "game": "Silent Hill 3",
+      "yearPlayed": "2003",
+      "yearReleased": "2003",
+      "finished": "Yes",
+      "score": "7.2"
+    },
+    {
+      "game": "Star Wars Jedi: Fallen Order",
+      "yearPlayed": "2020",
+      "yearReleased": "2019",
+      "finished": "Yes",
+      "score": "7.2"
+    },
+    {
+      "game": "Cronos the New Dawn",
+      "yearPlayed": "2026",
+      "yearReleased": "2025",
+      "finished": "Yes",
+      "score": "7.2"
+    },
+    {
+      "game": "The Outer Worlds",
+      "yearPlayed": "2019",
+      "yearReleased": "2019",
+      "finished": "Yes",
+      "score": "7.2"
+    },
+    {
+      "game": "Uncharted 3",
+      "yearPlayed": "2011",
+      "yearReleased": "2011",
+      "finished": "Yes",
+      "score": "7.2"
+    },
+    {
+      "game": "Call of Duty: Black Ops 6",
+      "yearPlayed": "2025",
+      "yearReleased": "2024",
+      "finished": "Yes",
+      "score": "7.2"
+    },
+    {
+      "game": "Call of Duty: Black Ops",
+      "yearPlayed": "2010",
+      "yearReleased": "2010",
+      "finished": "Yes",
+      "score": "7.1"
+    },
+    {
+      "game": "Dishonored 2",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "Yes",
+      "score": "7.1"
+    },
+    {
+      "game": "Mass Effect 3",
+      "yearPlayed": "2012",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "7.1"
+    },
+    {
+      "game": "Perfect Dark",
+      "yearPlayed": "2000",
+      "yearReleased": "2000",
+      "finished": "Yes",
+      "score": "7.1"
+    },
+    {
+      "game": "Ratchet & Clank Rift Apart",
+      "yearPlayed": "2022",
+      "yearReleased": "2021",
+      "finished": "Yes",
+      "score": "7.1"
+    },
+    {
+      "game": "South Park The Stick of Truth",
+      "yearPlayed": "2015",
+      "yearReleased": "2014",
+      "finished": "Yes",
+      "score": "7.1"
+    },
+    {
+      "game": "Supraland Six Inches Under",
+      "yearPlayed": "2023",
+      "yearReleased": "2022",
+      "finished": "Yes",
+      "score": "7.1"
+    },
+    {
+      "game": "System Shock Remake",
+      "yearPlayed": "2023",
+      "yearReleased": "2023",
+      "finished": "Yes",
+      "score": "7.1"
+    },
+    {
+      "game": "Transistor",
+      "yearPlayed": "2014",
+      "yearReleased": "2014",
+      "finished": "Yes",
+      "score": "7.1"
+    },
+    {
+      "game": "Batman Arkham Asylum",
+      "yearPlayed": "2009",
+      "yearReleased": "2009",
+      "finished": "Yes",
+      "score": "7.0"
+    },
+    {
+      "game": "Middle Earth: Shadow of Mordor",
+      "yearPlayed": "2014",
+      "yearReleased": "2014",
+      "finished": "Yes",
+      "score": "7.0"
+    },
+    {
+      "game": "Quantum Break",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "Yes",
+      "score": "7.0"
+    },
+    {
+      "game": "Soldier of Fortune",
+      "yearPlayed": "2000",
+      "yearReleased": "2000",
+      "finished": "Yes",
+      "score": "7.0"
+    },
+    {
+      "game": "The Swapper",
+      "yearPlayed": "2013",
+      "yearReleased": "2013",
+      "finished": "Yes",
+      "score": "7.0"
+    },
+    {
+      "game": "The Walking Dead",
+      "yearPlayed": "2013",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "7.0"
+    },
+    {
+      "game": "Thief",
+      "yearPlayed": "2014",
+      "yearReleased": "2014",
+      "finished": "Yes",
+      "score": "7.0"
+    },
+    {
+      "game": "Waterpark Simulator",
+      "yearPlayed": "2025",
+      "yearReleased": "2025",
+      "finished": "Yes",
+      "score": "7.0"
+    },
+    {
+      "game": "Wolfenstein 2: The New Colossus",
+      "yearPlayed": "2017",
+      "yearReleased": "2017",
+      "finished": "Yes",
+      "score": "7.0"
+    },
+    {
+      "game": "Hollow Knight: Silksong",
+      "yearPlayed": "2025",
+      "yearReleased": "2025",
+      "finished": "Yes",
+      "score": "7.0"
+    },
+    {
+      "game": "Assassin's Creed Origins",
+      "yearPlayed": "2017",
+      "yearReleased": "2017",
+      "finished": "Yes",
+      "score": "6.9"
+    },
+    {
+      "game": "Geometry Wars",
+      "yearPlayed": "2005",
+      "yearReleased": "2005",
+      "finished": "Yes",
+      "score": "6.9"
+    },
+    {
+      "game": "Wolfenstein: The New Order",
+      "yearPlayed": "2015",
+      "yearReleased": "2014",
+      "finished": "Yes",
+      "score": "6.9"
+    },
+    {
+      "game": "Dragon Age Origins",
+      "yearPlayed": "2009",
+      "yearReleased": "2009",
+      "finished": "Yes",
+      "score": "6.8"
+    },
+    {
+      "game": "Event[0]",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "Yes",
+      "score": "6.8"
+    },
+    {
+      "game": "Gears of War 3",
+      "yearPlayed": "2011",
+      "yearReleased": "2011",
+      "finished": "Yes",
+      "score": "6.8"
+    },
+    {
+      "game": "Ghost Recon",
+      "yearPlayed": "2001",
+      "yearReleased": "2001",
+      "finished": "Yes",
+      "score": "6.8"
+    },
+    {
+      "game": "Hitman",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "No",
+      "score": "6.8"
+    },
+    {
+      "game": "Blue Prince",
+      "yearPlayed": "2025",
+      "yearReleased": "2025",
+      "finished": "No",
+      "score": "6.8"
+    },
+    {
+      "game": "Hotline Miami",
+      "yearPlayed": "2013",
+      "yearReleased": "2012",
+      "finished": "No",
+      "score": "6.8"
+    },
+    {
+      "game": "Max Payne 2",
+      "yearPlayed": "2003",
+      "yearReleased": "2003",
+      "finished": "Yes",
+      "score": "6.8"
+    },
+    {
+      "game": "Onimusha",
+      "yearPlayed": "2001",
+      "yearReleased": "2001",
+      "finished": "Yes",
+      "score": "6.8"
+    },
+    {
+      "game": "Ori and the Blind Forest",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "Yes",
+      "score": "6.8"
+    },
+    {
+      "game": "Psi-Ops The Mindgate Conspiracy",
+      "yearPlayed": "2004",
+      "yearReleased": "2004",
+      "finished": "Yes",
+      "score": "6.8"
+    },
+    {
+      "game": "Resident Evil 2 Remake",
+      "yearPlayed": "2024",
+      "yearReleased": "2019",
+      "finished": "Yes",
+      "score": "6.8"
+    },
+    {
+      "game": "Return to Castle Wolfenstein",
+      "yearPlayed": "2001",
+      "yearReleased": "2001",
+      "finished": "Yes",
+      "score": "6.8"
+    },
+    {
+      "game": "Silent Hill 4",
+      "yearPlayed": "2004",
+      "yearReleased": "2004",
+      "finished": "Yes",
+      "score": "6.8"
+    },
+    {
+      "game": "Batman Arkham Knight",
+      "yearPlayed": "2016",
+      "yearReleased": "2015",
+      "finished": "Yes",
+      "score": "6.7"
+    },
+    {
+      "game": "Tormented Souls",
+      "yearPlayed": "2025",
+      "yearReleased": "2021",
+      "finished": "Yes",
+      "score": "6.7"
+    },
+    {
+      "game": "Doom: The Dark Ages",
+      "yearPlayed": "2025",
+      "yearReleased": "2025",
+      "finished": "Yes",
+      "score": "6.7"
+    },
+    {
+      "game": "Devil Daggers",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "No",
+      "score": "6.7"
+    },
+    {
+      "game": "Fable",
+      "yearPlayed": "2004",
+      "yearReleased": "2004",
+      "finished": "Yes",
+      "score": "6.7"
+    },
+    {
+      "game": "Far Cry 3",
+      "yearPlayed": "2013",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "6.7"
+    },
+    {
+      "game": "Killzone 2",
+      "yearPlayed": "2009",
+      "yearReleased": "2009",
+      "finished": "Yes",
+      "score": "6.7"
+    },
+    {
+      "game": "L.A. Noire",
+      "yearPlayed": "2011",
+      "yearReleased": "2011",
+      "finished": "Yes",
+      "score": "6.7"
+    },
+    {
+      "game": "Ori and the Will of the Wisps",
+      "yearPlayed": "2020",
+      "yearReleased": "2020",
+      "finished": "No",
+      "score": "6.7"
+    },
+    {
+      "game": "Painkiller",
+      "yearPlayed": "2004",
+      "yearReleased": "2004",
+      "finished": "Yes",
+      "score": "6.7"
+    },
+    {
+      "game": "Rise of the Tomb Raider",
+      "yearPlayed": "2015",
+      "yearReleased": "2015",
+      "finished": "No",
+      "score": "6.7"
+    },
+    {
+      "game": "Splinter Cell Conviction",
+      "yearPlayed": "2010",
+      "yearReleased": "2010",
+      "finished": "Yes",
+      "score": "6.7"
+    },
+    {
+      "game": "The Last of Us 2",
+      "yearPlayed": "2022",
+      "yearReleased": "2020",
+      "finished": "Yes",
+      "score": "6.7"
+    },
+    {
+      "game": "Uncharted",
+      "yearPlayed": "2007",
+      "yearReleased": "2007",
+      "finished": "Yes",
+      "score": "6.7"
+    },
+    {
+      "game": "Tormented Souls 2",
+      "yearPlayed": "2026",
+      "yearReleased": "2025",
+      "finished": "No",
+      "score": "6.6"
+    },
+    {
+      "game": "Halo 4",
+      "yearPlayed": "2012",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "6.6"
+    },
+    {
+      "game": "Heavy Rain",
+      "yearPlayed": "2010",
+      "yearReleased": "2010",
+      "finished": "Yes",
+      "score": "6.6"
+    },
+    {
+      "game": "Hyper Light Drifter",
+      "yearPlayed": "2017",
+      "yearReleased": "2016",
+      "finished": "No",
+      "score": "6.6"
+    },
+    {
+      "game": "Metal Gear Solid 3",
+      "yearPlayed": "2004",
+      "yearReleased": "2004",
+      "finished": "Yes",
+      "score": "6.6"
+    },
+    {
+      "game": "Psychonauts 2",
+      "yearPlayed": "2021",
+      "yearReleased": "2021",
+      "finished": "Yes",
+      "score": "6.6"
+    },
+    {
+      "game": "Starfield",
+      "yearPlayed": "2023",
+      "yearReleased": "2023",
+      "finished": "No",
+      "score": "6.6"
+    },
+    {
+      "game": "Tetris Effect",
+      "yearPlayed": "2020",
+      "yearReleased": "2020",
+      "finished": "Yes",
+      "score": "6.6"
+    },
+    {
+      "game": "Astro's Playroom",
+      "yearPlayed": "2020",
+      "yearReleased": "2020",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "Call of Duty: Black Ops 2",
+      "yearPlayed": "2012",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "Celeste",
+      "yearPlayed": "2018",
+      "yearReleased": "2018",
+      "finished": "No",
+      "score": "6.5"
+    },
+    {
+      "game": "Crash Bandicoot",
+      "yearPlayed": "1998",
+      "yearReleased": "1998",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "Crysis",
+      "yearPlayed": "2010",
+      "yearReleased": "2007",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "Devil May Cry",
+      "yearPlayed": "2001",
+      "yearReleased": "2001",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "FEAR",
+      "yearPlayed": "2005",
+      "yearReleased": "2005",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "Immortals Fenyx Rising",
+      "yearPlayed": "2021",
+      "yearReleased": "2020",
+      "finished": "No",
+      "score": "6.5"
+    },
+    {
+      "game": "Life is Strange",
+      "yearPlayed": "2015",
+      "yearReleased": "2015",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "Max Payne 3",
+      "yearPlayed": "2012",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "Neverwinter Knights",
+      "yearPlayed": "2003",
+      "yearReleased": "2002",
+      "finished": "No",
+      "score": "6.5"
+    },
+    {
+      "game": "Painkiller Hell & Damnation",
+      "yearPlayed": "2013",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "Prototype",
+      "yearPlayed": "2009",
+      "yearReleased": "2009",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "Quake",
+      "yearPlayed": "1996",
+      "yearReleased": "1996",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "QUBE 2",
+      "yearPlayed": "2018",
+      "yearReleased": "2018",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "Rainbow Six",
+      "yearPlayed": "2000",
+      "yearReleased": "2000",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "Ratchet & Clank",
+      "yearPlayed": "2002",
+      "yearReleased": "2002",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "Splinter Cell Blacklist",
+      "yearPlayed": "2013",
+      "yearReleased": "2013",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "Splinter Cell Double Agent",
+      "yearPlayed": "2006",
+      "yearReleased": "2006",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "StarFox 64",
+      "yearPlayed": "1997",
+      "yearReleased": "1997",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "Syndicate",
+      "yearPlayed": "2012",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "Tomb Raider",
+      "yearPlayed": "2013",
+      "yearReleased": "2013",
+      "finished": "Yes",
+      "score": "6.5"
+    },
+    {
+      "game": "Brothers - A Tale of Two Sons",
+      "yearPlayed": "2013",
+      "yearReleased": "2013",
+      "finished": "Yes",
+      "score": "6.4"
+    },
+    {
+      "game": "Gunpoint",
+      "yearPlayed": "2013",
+      "yearReleased": "2013",
+      "finished": "Yes",
+      "score": "6.4"
+    },
+    {
+      "game": "Ninja Gaiden",
+      "yearPlayed": "2004",
+      "yearReleased": "2004",
+      "finished": "Yes",
+      "score": "6.4"
+    },
+    {
+      "game": "Alan Wake 2",
+      "yearPlayed": "2024",
+      "yearReleased": "2023",
+      "finished": "No",
+      "score": "6.3"
+    },
+    {
+      "game": "Beyond Good & Evil",
+      "yearPlayed": "2003",
+      "yearReleased": "2003",
+      "finished": "Yes",
+      "score": "6.3"
+    },
+    {
+      "game": "Dying Light",
+      "yearPlayed": "2016",
+      "yearReleased": "2015",
+      "finished": "No",
+      "score": "6.3"
+    },
+    {
+      "game": "Far Cry",
+      "yearPlayed": "2004",
+      "yearReleased": "2004",
+      "finished": "Yes",
+      "score": "6.3"
+    },
+    {
+      "game": "FTL",
+      "yearPlayed": "2012",
+      "yearReleased": "2012",
+      "finished": "No",
+      "score": "6.3"
+    },
+    {
+      "game": "Halo 5: Guardians",
+      "yearPlayed": "2015",
+      "yearReleased": "2015",
+      "finished": "Yes",
+      "score": "6.3"
+    },
+    {
+      "game": "Medal of Honor: Allied Assault",
+      "yearPlayed": "2002",
+      "yearReleased": "2002",
+      "finished": "Yes",
+      "score": "6.3"
+    },
+    {
+      "game": "The Medium",
+      "yearPlayed": "2021",
+      "yearReleased": "2021",
+      "finished": "Yes",
+      "score": "6.3"
+    },
+    {
+      "game": "The Vanishing of Ethan Carter",
+      "yearPlayed": "2015",
+      "yearReleased": "2014",
+      "finished": "Yes",
+      "score": "6.3"
+    },
+    {
+      "game": "The Witcher",
+      "yearPlayed": "2009",
+      "yearReleased": "2007",
+      "finished": "No",
+      "score": "6.3"
+    },
+    {
+      "game": "Until Dawn",
+      "yearPlayed": "2015",
+      "yearReleased": "2015",
+      "finished": "Yes",
+      "score": "6.3"
+    },
+    {
+      "game": "Baba is You",
+      "yearPlayed": "2020",
+      "yearReleased": "2019",
+      "finished": "No",
+      "score": "6.2"
+    },
+    {
+      "game": "Borderlands 2",
+      "yearPlayed": "2013",
+      "yearReleased": "2012",
+      "finished": "No",
+      "score": "6.2"
+    },
+    {
+      "game": "Devil May Cry 2",
+      "yearPlayed": "2003",
+      "yearReleased": "2003",
+      "finished": "Yes",
+      "score": "6.2"
+    },
+    {
+      "game": "Star Wars Jedi Survivor",
+      "yearPlayed": "2025",
+      "yearReleased": "2023",
+      "finished": "No",
+      "score": "6.2"
+    },
+    {
+      "game": "Far Cry 4",
+      "yearPlayed": "2014",
+      "yearReleased": "2014",
+      "finished": "No",
+      "score": "6.2"
+    },
+    {
+      "game": "Gears of War 4",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "Yes",
+      "score": "6.2"
+    },
+    {
+      "game": "Perfect Dark Zero",
+      "yearPlayed": "2005",
+      "yearReleased": "2005",
+      "finished": "Yes",
+      "score": "6.2"
+    },
+    {
+      "game": "Resident Evil",
+      "yearPlayed": "1997",
+      "yearReleased": "1996",
+      "finished": "Yes",
+      "score": "6.2"
+    },
+    {
+      "game": "Returnal",
+      "yearPlayed": "2022",
+      "yearReleased": "2021",
+      "finished": "No",
+      "score": "6.2"
+    },
+    {
+      "game": "Sekiro",
+      "yearPlayed": "2019",
+      "yearReleased": "2019",
+      "finished": "No",
+      "score": "6.2"
+    },
+    {
+      "game": "Stalker Call of Pripyat",
+      "yearPlayed": "2010",
+      "yearReleased": "2010",
+      "finished": "No",
+      "score": "6.2"
+    },
+    {
+      "game": "Stalker Shadow of Chernobyl",
+      "yearPlayed": "2009",
+      "yearReleased": "2007",
+      "finished": "No",
+      "score": "6.2"
+    },
+    {
+      "game": "Visage",
+      "yearPlayed": "2021",
+      "yearReleased": "2020",
+      "finished": "No",
+      "score": "6.2"
+    },
+    {
+      "game": "What Remains of Edith Finch",
+      "yearPlayed": "2017",
+      "yearReleased": "2017",
+      "finished": "Yes",
+      "score": "6.2"
+    },
+    {
+      "game": "Metaphor: Refantazio",
+      "yearPlayed": "2025",
+      "yearReleased": "2024",
+      "finished": "No",
+      "score": "6.1"
+    },
+    {
+      "game": "Baldur's Gate 3",
+      "yearPlayed": "2026",
+      "yearReleased": "2023",
+      "finished": "No",
+      "score": "6.1"
+    },
+    {
+      "game": "Assassin's Creed Valhalla",
+      "yearPlayed": "2020",
+      "yearReleased": "2020",
+      "finished": "No",
+      "score": "6.1"
+    },
+    {
+      "game": "Call of Duty",
+      "yearPlayed": "2003",
+      "yearReleased": "2003",
+      "finished": "Yes",
+      "score": "6.1"
+    },
+    {
+      "game": "Call of Duty: Black Ops Cold War",
+      "yearPlayed": "2020",
+      "yearReleased": "2020",
+      "finished": "Yes",
+      "score": "6.1"
+    },
+    {
+      "game": "Cuphead",
+      "yearPlayed": "2018",
+      "yearReleased": "2017",
+      "finished": "No",
+      "score": "6.1"
+    },
+    {
+      "game": "Detroit Become Human",
+      "yearPlayed": "2021",
+      "yearReleased": "2018",
+      "finished": "Yes",
+      "score": "6.1"
+    },
+    {
+      "game": "Divinity Original Sin 2",
+      "yearPlayed": "2019",
+      "yearReleased": "2017",
+      "finished": "No",
+      "score": "6.1"
+    },
+    {
+      "game": "Hexen",
+      "yearPlayed": "1995",
+      "yearReleased": "1995",
+      "finished": "Yes",
+      "score": "6.1"
+    },
+    {
+      "game": "Obduction",
+      "yearPlayed": "2021",
+      "yearReleased": "2016",
+      "finished": "No",
+      "score": "6.1"
+    },
+    {
+      "game": "Saints Row 2",
+      "yearPlayed": "2008",
+      "yearReleased": "2008",
+      "finished": "No",
+      "score": "6.1"
+    },
+    {
+      "game": "Sunset Overdrive",
+      "yearPlayed": "2014",
+      "yearReleased": "2014",
+      "finished": "Yes",
+      "score": "6.1"
+    },
+    {
+      "game": "Superbrothers: Sword & Sworcery",
+      "yearPlayed": "2013",
+      "yearReleased": "2011",
+      "finished": "Yes",
+      "score": "6.1"
+    },
+    {
+      "game": "Atomic Heart",
+      "yearPlayed": "2023",
+      "yearReleased": "2023",
+      "finished": "No",
+      "score": "6.0"
+    },
+    {
+      "game": "Bloodborne",
+      "yearPlayed": "2015",
+      "yearReleased": "2015",
+      "finished": "No",
+      "score": "6.0"
+    },
+    {
+      "game": "Condemned 2",
+      "yearPlayed": "2008",
+      "yearReleased": "2008",
+      "finished": "Yes",
+      "score": "6.0"
+    },
+    {
+      "game": "Donkey Kong 64",
+      "yearPlayed": "2000",
+      "yearReleased": "1999",
+      "finished": "Yes",
+      "score": "6.0"
+    },
+    {
+      "game": "Escape From Monkey Island",
+      "yearPlayed": "2000",
+      "yearReleased": "2000",
+      "finished": "Yes",
+      "score": "6.0"
+    },
+    {
+      "game": "Fable 2",
+      "yearPlayed": "2008",
+      "yearReleased": "2008",
+      "finished": "Yes",
+      "score": "6.0"
+    },
+    {
+      "game": "Gone Home",
+      "yearPlayed": "2013",
+      "yearReleased": "2013",
+      "finished": "Yes",
+      "score": "6.0"
+    },
+    {
+      "game": "Heretic",
+      "yearPlayed": "1994",
+      "yearReleased": "1994",
+      "finished": "Yes",
+      "score": "6.0"
+    },
+    {
+      "game": "Hitman Absolution",
+      "yearPlayed": "2013",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "6.0"
+    },
+    {
+      "game": "Hitman: Codename 47",
+      "yearPlayed": "2000",
+      "yearReleased": "2000",
+      "finished": "Yes",
+      "score": "6.0"
+    },
+    {
+      "game": "Man of Medan",
+      "yearPlayed": "2019",
+      "yearReleased": "2019",
+      "finished": "Yes",
+      "score": "6.0"
+    },
+    {
+      "game": "Red Dead Redemption 2",
+      "yearPlayed": "2018",
+      "yearReleased": "2018",
+      "finished": "Yes",
+      "score": "6.0"
+    },
+    {
+      "game": "Riven",
+      "yearPlayed": "1999",
+      "yearReleased": "1997",
+      "finished": "Yes",
+      "score": "6.0"
+    },
+    {
+      "game": "Super Mario Galaxy",
+      "yearPlayed": "2008",
+      "yearReleased": "2007",
+      "finished": "Yes",
+      "score": "6.0"
+    },
+    {
+      "game": "Tunic",
+      "yearPlayed": "2022",
+      "yearReleased": "2022",
+      "finished": "No",
+      "score": "6.0"
+    },
+    {
+      "game": "Turok",
+      "yearPlayed": "1997",
+      "yearReleased": "1997",
+      "finished": "Yes",
+      "score": "6.0"
+    },
+    {
+      "game": "Riven Remake",
+      "yearPlayed": "2025",
+      "yearReleased": "2024",
+      "finished": "No",
+      "score": "5.9"
+    },
+    {
+      "game": "Call of Duty 2",
+      "yearPlayed": "2005",
+      "yearReleased": "2005",
+      "finished": "Yes",
+      "score": "5.9"
+    },
+    {
+      "game": "Firewatch",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "Yes",
+      "score": "5.9"
+    },
+    {
+      "game": "Lies of P",
+      "yearPlayed": "2024",
+      "yearReleased": "2023",
+      "finished": "No",
+      "score": "5.9"
+    },
+    {
+      "game": "Metro Exodus",
+      "yearPlayed": "2019",
+      "yearReleased": "2019",
+      "finished": "No",
+      "score": "5.9"
+    },
+    {
+      "game": "NieR:Automata",
+      "yearPlayed": "2017",
+      "yearReleased": "2017",
+      "finished": "No",
+      "score": "5.9"
+    },
+    {
+      "game": "Shadow of the Tomb Raider",
+      "yearPlayed": "2018",
+      "yearReleased": "2018",
+      "finished": "No",
+      "score": "5.9"
+    },
+    {
+      "game": "Super Mario Galaxy 2",
+      "yearPlayed": "2010",
+      "yearReleased": "2010",
+      "finished": "No",
+      "score": "5.9"
+    },
+    {
+      "game": "Titanfall",
+      "yearPlayed": "2014",
+      "yearReleased": "2014",
+      "finished": "Yes",
+      "score": "5.9"
+    },
+    {
+      "game": "Order of the Sinking Star",
+      "yearPlayed": "2026",
+      "yearReleased": "2026",
+      "finished": "No",
+      "score": "5.9"
+    },
+    {
+      "game": "A Way Out",
+      "yearPlayed": "2018",
+      "yearReleased": "2018",
+      "finished": "Yes",
+      "score": "5.8"
+    },
+    {
+      "game": "Crackdown 2",
+      "yearPlayed": "2010",
+      "yearReleased": "2010",
+      "finished": "Yes",
+      "score": "5.8"
+    },
+    {
+      "game": "Fable 3",
+      "yearPlayed": "2010",
+      "yearReleased": "2010",
+      "finished": "Yes",
+      "score": "5.8"
+    },
+    {
+      "game": "Geometry Wars 3",
+      "yearPlayed": "2014",
+      "yearReleased": "2014",
+      "finished": "Yes",
+      "score": "5.8"
+    },
+    {
+      "game": "Horizon Forbidden West",
+      "yearPlayed": "2022",
+      "yearReleased": "2022",
+      "finished": "No",
+      "score": "5.8"
+    },
+    {
+      "game": "Metal Gear Solid 5",
+      "yearPlayed": "2015",
+      "yearReleased": "2015",
+      "finished": "No",
+      "score": "5.8"
+    },
+    {
+      "game": "Mirrors Edge Catalyst",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "Yes",
+      "score": "5.8"
+    },
+    {
+      "game": "Myst 4 Revelation",
+      "yearPlayed": "2004",
+      "yearReleased": "2004",
+      "finished": "Yes",
+      "score": "5.8"
+    },
+    {
+      "game": "Outlast",
+      "yearPlayed": "2013",
+      "yearReleased": "2013",
+      "finished": "No",
+      "score": "5.8"
+    },
+    {
+      "game": "Borderlands",
+      "yearPlayed": "2009",
+      "yearReleased": "2009",
+      "finished": "No",
+      "score": "5.7"
+    },
+    {
+      "game": "Myst Exile",
+      "yearPlayed": "2003",
+      "yearReleased": "2001",
+      "finished": "Yes",
+      "score": "5.7"
+    },
+    {
+      "game": "QUBE",
+      "yearPlayed": "2011",
+      "yearReleased": "2011",
+      "finished": "Yes",
+      "score": "5.7"
+    },
+    {
+      "game": "Superliminal",
+      "yearPlayed": "2020",
+      "yearReleased": "2019",
+      "finished": "No",
+      "score": "5.7"
+    },
+    {
+      "game": "Tacoma",
+      "yearPlayed": "2017",
+      "yearReleased": "2017",
+      "finished": "Yes",
+      "score": "5.7"
+    },
+    {
+      "game": "The End is Nigh",
+      "yearPlayed": "2018",
+      "yearReleased": "2017",
+      "finished": "No",
+      "score": "5.7"
+    },
+    {
+      "game": "Alien Isolation",
+      "yearPlayed": "2018",
+      "yearReleased": "2014",
+      "finished": "No",
+      "score": "5.6"
+    },
+    {
+      "game": "Dark Souls 2",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "No",
+      "score": "5.6"
+    },
+    {
+      "game": "Splasher",
+      "yearPlayed": "2017",
+      "yearReleased": "2017",
+      "finished": "No",
+      "score": "5.6"
+    },
+    {
+      "game": "Kingdom Come Deliverance 2",
+      "yearPlayed": "2025",
+      "yearReleased": "2025",
+      "finished": "No",
+      "score": "5.6"
+    },
+    {
+      "game": "Botany Manor",
+      "yearPlayed": "2026",
+      "yearReleased": "2024",
+      "finished": "Yes",
+      "score": "5.5"
+    },
+    {
+      "game": "Child of Eden",
+      "yearPlayed": "2011",
+      "yearReleased": "2011",
+      "finished": "No",
+      "score": "5.5"
+    },
+    {
+      "game": "Cocoon",
+      "yearPlayed": "2024",
+      "yearReleased": "2023",
+      "finished": "No",
+      "score": "5.5"
+    },
+    {
+      "game": "Crackdown 3",
+      "yearPlayed": "2019",
+      "yearReleased": "2019",
+      "finished": "Yes",
+      "score": "5.5"
+    },
+    {
+      "game": "Dark Souls",
+      "yearPlayed": "2011",
+      "yearReleased": "2011",
+      "finished": "No",
+      "score": "5.5"
+    },
+    {
+      "game": "Destiny",
+      "yearPlayed": "2014",
+      "yearReleased": "2014",
+      "finished": "No",
+      "score": "5.5"
+    },
+    {
+      "game": "Doom 3",
+      "yearPlayed": "2004",
+      "yearReleased": "2004",
+      "finished": "Yes",
+      "score": "5.5"
+    },
+    {
+      "game": "Dragon Age Inquisition",
+      "yearPlayed": "2014",
+      "yearReleased": "2014",
+      "finished": "No",
+      "score": "5.5"
+    },
+    {
+      "game": "Hellblade: Senua's Sacrifice",
+      "yearPlayed": "2017",
+      "yearReleased": "2017",
+      "finished": "No",
+      "score": "5.5"
+    },
+    {
+      "game": "Journey",
+      "yearPlayed": "2012",
+      "yearReleased": "2012",
+      "finished": "Yes",
+      "score": "5.5"
+    },
+    {
+      "game": "The Pedestrian",
+      "yearPlayed": "2021",
+      "yearReleased": "2021",
+      "finished": "Yes",
+      "score": "5.5"
+    },
+    {
+      "game": "Turok Evolution",
+      "yearPlayed": "2002",
+      "yearReleased": "2002",
+      "finished": "Yes",
+      "score": "5.5"
+    },
+    {
+      "game": "XCOM Enemy Unknown",
+      "yearPlayed": "2012",
+      "yearReleased": "2012",
+      "finished": "No",
+      "score": "5.5"
+    },
+    {
+      "game": "Metal Eden",
+      "yearPlayed": "2025",
+      "yearReleased": "2025",
+      "finished": "Yes",
+      "score": "5.5"
+    },
+    {
+      "game": "Ooo",
+      "yearPlayed": "2025",
+      "yearReleased": "2025",
+      "finished": "Yes",
+      "score": "5.5"
+    },
+    {
+      "game": "Hacknet",
+      "yearPlayed": "2015",
+      "yearReleased": "2015",
+      "finished": "No",
+      "score": "5.4"
+    },
+    {
+      "game": "Just Cause 2",
+      "yearPlayed": "2012",
+      "yearReleased": "2010",
+      "finished": "No",
+      "score": "5.4"
+    },
+    {
+      "game": "Fract OSC",
+      "yearPlayed": "2014",
+      "yearReleased": "2014",
+      "finished": "No",
+      "score": "5.3"
+    },
+    {
+      "game": "Quantum Conundrum",
+      "yearPlayed": "2013",
+      "yearReleased": "2012",
+      "finished": "No",
+      "score": "5.3"
+    },
+    {
+      "game": "He Who Watches",
+      "yearPlayed": "2026",
+      "yearReleased": "2026",
+      "finished": "No",
+      "score": "5.2"
+    },
+    {
+      "game": "Deliver Us The Moon",
+      "yearPlayed": "2020",
+      "yearReleased": "2020",
+      "finished": "Yes",
+      "score": "5.2"
+    },
+    {
+      "game": "Spec Ops The Line",
+      "yearPlayed": "2013",
+      "yearReleased": "2012",
+      "finished": "No",
+      "score": "5.2"
+    },
+    {
+      "game": "Just Cause",
+      "yearPlayed": "2006",
+      "yearReleased": "2006",
+      "finished": "Yes",
+      "score": "5.1"
+    },
+    {
+      "game": "Linelight",
+      "yearPlayed": "2017",
+      "yearReleased": "2017",
+      "finished": "No",
+      "score": "5.1"
+    },
+    {
+      "game": "Robocop: Rogue City",
+      "yearPlayed": "2025",
+      "yearReleased": "2024",
+      "finished": "No",
+      "score": "5.1"
+    },
+    {
+      "game": "Fallout 4",
+      "yearPlayed": "2016",
+      "yearReleased": "2015",
+      "finished": "No",
+      "score": "5.0"
+    },
+    {
+      "game": "Inside",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "Yes",
+      "score": "5.0"
+    },
+    {
+      "game": "Limbo",
+      "yearPlayed": "2012",
+      "yearReleased": "2010",
+      "finished": "Yes",
+      "score": "5.0"
+    },
+    {
+      "game": "Return of the Obra Dinn",
+      "yearPlayed": "2020",
+      "yearReleased": "2018",
+      "finished": "No",
+      "score": "5.0"
+    },
+    {
+      "game": "Bit Trip Runner",
+      "yearPlayed": "2013",
+      "yearReleased": "2010",
+      "finished": "No",
+      "score": "4.9"
+    },
+    {
+      "game": "Streets of Rogue",
+      "yearPlayed": "2020",
+      "yearReleased": "2019",
+      "finished": "No",
+      "score": "4.9"
+    },
+    {
+      "game": "Dreamfall Chapters",
+      "yearPlayed": "2017",
+      "yearReleased": "2017",
+      "finished": "No",
+      "score": "4.8"
+    },
+    {
+      "game": "Ghost Recon Advanced Warfighter",
+      "yearPlayed": "2006",
+      "yearReleased": "2006",
+      "finished": "Yes",
+      "score": "4.8"
+    },
+    {
+      "game": "Hi-Fi Rush",
+      "yearPlayed": "2023",
+      "yearReleased": "2023",
+      "finished": "No",
+      "score": "4.8"
+    },
+    {
+      "game": "Prey (original)",
+      "yearPlayed": "2006",
+      "yearReleased": "2006",
+      "finished": "No",
+      "score": "4.7"
+    },
+    {
+      "game": "Remember Me",
+      "yearPlayed": "2015",
+      "yearReleased": "2013",
+      "finished": "No",
+      "score": "4.7"
+    },
+    {
+      "game": "The Order 1886",
+      "yearPlayed": "2015",
+      "yearReleased": "2015",
+      "finished": "Yes",
+      "score": "4.7"
+    },
+    {
+      "game": "Homesick",
+      "yearPlayed": "2016",
+      "yearReleased": "2015",
+      "finished": "Yes",
+      "score": "4.6"
+    },
+    {
+      "game": "Ryse: Son of Rome",
+      "yearPlayed": "2013",
+      "yearReleased": "2013",
+      "finished": "Yes",
+      "score": "4.6"
+    },
+    {
+      "game": "Halo Infinite",
+      "yearPlayed": "2021",
+      "yearReleased": "2021",
+      "finished": "No",
+      "score": "4.5"
+    },
+    {
+      "game": "Mass Effect Andromeda",
+      "yearPlayed": "2017",
+      "yearReleased": "2017",
+      "finished": "No",
+      "score": "4.5"
+    },
+    {
+      "game": "Agents of Mayhem",
+      "yearPlayed": "2017",
+      "yearReleased": "2017",
+      "finished": "No",
+      "score": "4.4"
+    },
+    {
+      "game": "Below",
+      "yearPlayed": "2018",
+      "yearReleased": "2018",
+      "finished": "No",
+      "score": "4.4"
+    },
+    {
+      "game": "Cradle",
+      "yearPlayed": "2016",
+      "yearReleased": "2015",
+      "finished": "No",
+      "score": "4.4"
+    },
+    {
+      "game": "Kingdom Come Deliverance",
+      "yearPlayed": "2019",
+      "yearReleased": "2018",
+      "finished": "No",
+      "score": "4.4"
+    },
+    {
+      "game": "Her Story",
+      "yearPlayed": "2016",
+      "yearReleased": "2015",
+      "finished": "No",
+      "score": "4.3"
+    },
+    {
+      "game": "Red Dead Redemption",
+      "yearPlayed": "2010",
+      "yearReleased": "2010",
+      "finished": "No",
+      "score": "4.3"
+    },
+    {
+      "game": "Luftrausers",
+      "yearPlayed": "2015",
+      "yearReleased": "2014",
+      "finished": "No",
+      "score": "4.2"
+    },
+    {
+      "game": "Pneuma Breath of Life",
+      "yearPlayed": "2015",
+      "yearReleased": "2015",
+      "finished": "No",
+      "score": "4.2"
+    },
+    {
+      "game": "Unravel",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "No",
+      "score": "4.2"
+    },
+    {
+      "game": "Beyond Two Souls",
+      "yearPlayed": "2013",
+      "yearReleased": "2013",
+      "finished": "No",
+      "score": "4.1"
+    },
+    {
+      "game": "Rain World",
+      "yearPlayed": "2017",
+      "yearReleased": "2017",
+      "finished": "No",
+      "score": "4.0"
+    },
+    {
+      "game": "Recore",
+      "yearPlayed": "2016",
+      "yearReleased": "2016",
+      "finished": "No",
+      "score": "3.9"
+    },
+    {
+      "game": "Black",
+      "yearPlayed": "2006",
+      "yearReleased": "2006",
+      "finished": "No",
+      "score": "3.7"
+    },
+    {
+      "game": "The Legend of Zelda Breath of the Wild",
+      "yearPlayed": "2017",
+      "yearReleased": "2017",
+      "finished": "No",
+      "score": "3.5"
+    },
+    {
+      "game": "Miasmata",
+      "yearPlayed": "2013",
+      "yearReleased": "2012",
+      "finished": "No",
+      "score": "3.4"
+    },
+    {
+      "game": "Kairo",
+      "yearPlayed": "2017",
+      "yearReleased": "2013",
+      "finished": "No",
+      "score": "3.2"
+    },
+    {
+      "game": "The Misadventures of PB Winterbottom",
+      "yearPlayed": "2011",
+      "yearReleased": "2010",
+      "finished": "No",
+      "score": "3.1"
+    },
+    {
+      "game": "Aegis Wing",
+      "yearPlayed": "2007",
+      "yearReleased": "2007",
+      "finished": "No",
+      "score": "3.0"
+    },
+    {
+      "game": "King Kong",
+      "yearPlayed": "2005",
+      "yearReleased": "2005",
+      "finished": "Yes",
+      "score": "2.5"
+    }
+  ]
+}

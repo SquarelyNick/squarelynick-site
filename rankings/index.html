@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nick's Game Rankings</title>
+  <meta name="description" content="Ranked single-player games, from favorites down.">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">SquarelyNick</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="/">Home</a>
+      <a href="/backlog/">Backlog</a>
+      <a href="/rankings/" aria-current="page">Rankings</a>
+    </nav>
+  </header>
+  <main class="wrap" id="app">
+    <h1>Nick's Game Rankings</h1>
+    <p class="lede" id="summary">My ranked single-player games, from my favorites down.</p>
+    <p class="error" id="load-error" hidden>The rankings data could not be loaded.</p>
+
+    <section class="section" id="rankings">
+      <h2>Rankings</h2>
+      <p class="caption">Games keep their overall rank when you search, filter, or sort.</p>
+      <div class="filters">
+        <div class="field grow">
+          <label for="query">Search</label>
+          <input id="query" type="search" placeholder="Search games" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="band">Score</label>
+          <select id="band"></select>
+        </div>
+        <div class="field">
+          <label for="finished">Finished</label>
+          <select id="finished"></select>
+        </div>
+        <div class="field">
+          <label for="year">Year played</label>
+          <select id="year"></select>
+        </div>
+        <div class="field">
+          <label for="decade">Year released</label>
+          <select id="decade"></select>
+        </div>
+        <div class="field">
+          <label for="sort">Sort</label>
+          <select id="sort">
+            <option value="rank">Rank: highest first</option>
+            <option value="low">Rank: lowest first</option>
+            <option value="title">Title A–Z</option>
+            <option value="played">Most recently played</option>
+            <option value="released">Newest releases</option>
+          </select>
+        </div>
+        <button type="button" id="reset" hidden>Reset</button>
+      </div>
+      <p class="muted" id="showing"></p>
+      <div class="table-wrap" id="table-wrap"></div>
+    </section>
+
+    <section class="section" id="overview">
+      <h2>Overview</h2>
+      <p id="overview-text"></p>
+      <div class="split">
+        <div class="card">
+          <h3>Games by score</h3>
+          <div class="bars" id="score-bars"></div>
+        </div>
+        <div class="card">
+          <h3>Games by release decade</h3>
+          <div class="bars" id="decade-bars"></div>
+        </div>
+      </div>
+    </section>
+    <a class="back-to-top" href="#rankings">Back to top</a>
+  </main>
+  <script src="/js/rankings.js"></script>
+</body>
+</html>
