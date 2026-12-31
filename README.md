@@ -32,6 +32,7 @@ Edit the JSON files and commit them to `main`. GitHub Pages will publish the new
 ```json
 {
   "asOf": "December 29, 2026",
+  "justFinished": "Exact Game Title",
   "upNext": ["Exact Game Title"],
   "games": [
     {
@@ -49,14 +50,22 @@ Edit the JSON files and commit them to `main`. GitHub Pages will publish the new
 | Field | Type | Notes |
 | --- | --- | --- |
 | `asOf` | string | Date shown under the progress metrics. |
+| `justFinished` | string or `null` | Exact `title` of the spreadsheet game whose Status is `Just beaten`, or `null` when no game has that status. The Just finished card looks up this title in `games` for platform and rating. |
 | `upNext` | string[] | Exact `title` values, in queue order. Games with `status` `"Playing"` appear under Now playing. |
 | `games` | object[] | Full backlog, in original list order. Finished games stay on the list with status `"Beaten"` or `"Dropped"` until they are removed. |
-| `games[].title` | string | Exact game title. Used as the key for progress and Up next. |
+| `games[].title` | string | Exact game title. Used as the key for progress, Just finished, and Up next. |
 | `games[].platform` | string | Store or service. Use `""` when unknown; the page shows a dash and filters it as `Not listed`. |
 | `games[].genre` | string | Genre label. |
 | `games[].hours` | number or `null` | Approximate hours. Use `null` when unknown. |
-| `games[].status` | string | `"Backlog"`, `"Playing"`, `"Beaten"`, or `"Dropped"`. A game is unfinished while it is Backlog or Playing. A game is cleared when it is Beaten or Dropped, including games that were not a good fit. |
+| `games[].status` | string | `"Backlog"`, `"Playing"`, `"Beaten"`, or `"Dropped"`. A game is unfinished while it is Backlog or Playing. A game is cleared when it is Beaten or Dropped, including games that were not a good fit. Never store `"Just beaten"` in this field. |
 | `games[].rating` | string | Rating text, or `""` if none yet. |
+
+Spreadsheet Status mapping for the nightly job:
+
+- Spreadsheet `Just beaten` → set top-level `justFinished` to that game's exact title, and store that game's `games[].status` as `"Beaten"`. Counters, the Cleared tab, and other Beaten logic then keep working.
+- If no spreadsheet row has Status `Just beaten`, set `justFinished` to `null`.
+- Spreadsheet `Backlog`, `Playing`, `Beaten`, and `Dropped` copy through to `games[].status` unchanged.
+- At most one game should be `Just beaten`. If more than one appears, use the last one in sheet order for `justFinished` and store every such game as `"Beaten"`.
 
 ### `data/rankings.json`
 
