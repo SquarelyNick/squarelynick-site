@@ -1,48 +1,138 @@
 {
   "series": [
     {
+      "name": "Amnesia",
+      "games": [
+        "Amnesia: The Dark Descent",
+        "Amnesia: Rebirth",
+        "Amnesia: The Bunker"
+      ]
+    },
+    {
       "name": "Blasphemous",
-      "games": ["Blasphemous", "Blasphemous 2"]
+      "games": [
+        "Blasphemous",
+        "Blasphemous 2"
+      ]
     },
     {
       "name": "Crysis",
-      "games": ["Crysis", "Crysis 2", "Crysis 3"]
+      "games": [
+        "Crysis",
+        "Crysis 2",
+        "Crysis 3"
+      ]
     },
     {
       "name": "Doom",
-      "games": ["Doom 1", "The Ultimate Doom", "Doom 2", "Final Doom", "Doom 64", "Doom 3"]
+      "games": [
+        "Doom 1",
+        "The Ultimate Doom",
+        "Doom 2",
+        "Final Doom",
+        "Doom 64",
+        "Doom 3"
+      ]
     },
     {
       "name": "Escape Academy",
-      "games": ["Escape Academy", "Escape Academy 2"]
+      "games": [
+        "Escape Academy",
+        "Escape Academy 2"
+      ]
     },
     {
       "name": "Fear",
-      "games": ["Fear 1", "Fear 2", "Fear 3"]
+      "games": [
+        "Fear 1",
+        "Fear 2",
+        "Fear 3"
+      ]
+    },
+    {
+      "name": "Figment",
+      "games": [
+        "Figment",
+        "Figment 2"
+      ]
     },
     {
       "name": "Final Fantasy VII",
-      "games": ["Final Fantasy VII Remake Intergrade", "Final Fantasy VII Rebirth"]
+      "games": [
+        "Final Fantasy VII Remake Intergrade",
+        "Final Fantasy VII Rebirth"
+      ]
     },
     {
       "name": "Forgive Me Father",
-      "games": ["Forgive Me Father", "Forgive Me Father 2"]
+      "games": [
+        "Forgive Me Father",
+        "Forgive Me Father 2"
+      ]
     },
     {
       "name": "Ghostrunner",
-      "games": ["Ghostrunner", "Ghostrunner 2"]
+      "games": [
+        "Ghostrunner",
+        "Ghostrunner 2"
+      ]
+    },
+    {
+      "name": "Guacamelee",
+      "games": [
+        "Guacamelee",
+        "Guacamelee 2"
+      ]
+    },
+    {
+      "name": "High on Life",
+      "games": [
+        "High on Life",
+        "High on Life 2"
+      ]
     },
     {
       "name": "Hotline Miami",
-      "games": ["Hotline Miami", "Hotline Miami 2"]
+      "games": [
+        "Hotline Miami",
+        "Hotline Miami 2"
+      ]
+    },
+    {
+      "name": "Kingdom Come: Deliverance",
+      "games": [
+        "Kingdom Come Deliverance",
+        "Kingdom Come Deliverance 2"
+      ]
+    },
+    {
+      "name": "Moonlighter",
+      "games": [
+        "Moonlighter",
+        "Moonlighter 2"
+      ]
     },
     {
       "name": "Mortal Shell",
-      "games": ["Mortal Shell", "Mortal Shell 2"]
+      "games": [
+        "Mortal Shell",
+        "Mortal Shell 2"
+      ]
     },
     {
       "name": "Project Warlock",
-      "games": ["Project Warlock", "Project Warlock 2"]
+      "games": [
+        "Project Warlock",
+        "Project Warlock 2"
+      ]
+    },
+    {
+      "name": "Quake",
+      "games": [
+        "Quake 1",
+        "Quake 2",
+        "Quake 4"
+      ]
     },
     {
       "name": "Resident Evil",
@@ -60,24 +150,68 @@
       ]
     },
     {
+      "name": "S.T.A.L.K.E.R.",
+      "games": [
+        "Stalker: Shadow of Chornobyl",
+        "Stalker: Call of Prypiat",
+        "Stalker 2: Heart of Chornobyl"
+      ]
+    },
+    {
       "name": "Space Grunts",
-      "games": ["Space Grunts", "Space Grunts 2"]
+      "games": [
+        "Space Grunts",
+        "Space Grunts 2"
+      ]
     },
     {
       "name": "Sprawl",
-      "games": ["Sprawl", "Sprawl Zero"]
+      "games": [
+        "Sprawl",
+        "Sprawl Zero"
+      ]
     },
     {
       "name": "Strange Horticulture",
-      "games": ["Strange Horticulture", "Strange Antiquities"]
+      "games": [
+        "Strange Horticulture",
+        "Strange Antiquities"
+      ]
+    },
+    {
+      "name": "System Shock",
+      "games": [
+        "System Shock",
+        "System Shock 2"
+      ]
+    },
+    {
+      "name": "The Darkside Detective",
+      "games": [
+        "The Darkside Detective",
+        "The Darkside Detective A Fumble in the Dark"
+      ]
     },
     {
       "name": "The House of Da Vinci",
-      "games": ["The House of Da Vinci", "The House of Da Vinci 2"]
+      "games": [
+        "The House of Da Vinci",
+        "The House of Da Vinci 2"
+      ]
     },
     {
       "name": "The Sinking City",
-      "games": ["The Sinking City", "The Sinking City 2"]
+      "games": [
+        "The Sinking City",
+        "The Sinking City 2"
+      ]
+    },
+    {
+      "name": "Turnip Boy",
+      "games": [
+        "Turnip Boy Commits Tax Evasion",
+        "Turnip Boy Robs a Bank"
+      ]
     }
   ]
 }

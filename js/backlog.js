@@ -63,6 +63,7 @@ function fillSelect(select, options) {
 async function main() {
   const errorEl = document.getElementById("load-error");
   let data;
+  let replayGames = [];
   try {
     const res = await fetch("/data/backlog.json");
     if (!res.ok) throw new Error("bad status");
@@ -70,6 +71,15 @@ async function main() {
   } catch (err) {
     errorEl.hidden = false;
     return;
+  }
+  try {
+    const replayRes = await fetch("/data/replay.json");
+    if (replayRes.ok) {
+      const replayData = await replayRes.json();
+      replayGames = replayData.games || [];
+    }
+  } catch (err) {
+    replayGames = [];
   }
 
   const games = data.games;
@@ -164,6 +174,13 @@ async function main() {
   const platformEl = document.getElementById("platform");
   const sortEl = document.getElementById("sort");
   const resetEl = document.getElementById("reset");
+  const genreField = document.getElementById("genre-field");
+  const statusField = document.getElementById("status-field");
+  const replayPlatforms = tally(replayGames.map((g) => g.platform || "Not listed"));
+
+  function isReplayList() {
+    return state.list === "replay";
+  }
 
   function statusesForList() {
     return state.list === "cleared" ? CLEARED_STATUSES : UNFINISHED_STATUSES;
@@ -179,19 +196,63 @@ async function main() {
     statusEl.value = state.status;
   }
 
+  function fillPlatformSelect() {
+    const rows = isReplayList() ? replayPlatforms : platforms;
+    if (state.platform !== "All" && !rows.some(([name]) => name === state.platform)) state.platform = "All";
+    fillSelect(platformEl, [
+      ["All", "All platforms"],
+      ...rows.map(([name]) => [name, name]),
+    ]);
+    platformEl.value = state.platform;
+  }
+
+  function fillSortSelect() {
+    const options = isReplayList()
+      ? [["default", "Original order"], ["title", "Title A–Z"]]
+      : [
+          ["default", "Original order"],
+          ["title", "Title A–Z"],
+          ["short", "Shortest first"],
+          ["long", "Longest first"],
+        ];
+    if (!options.some(([value]) => value === state.sort)) state.sort = "default";
+    fillSelect(sortEl, options);
+    sortEl.value = state.sort;
+  }
+
+  function syncListControls() {
+    const replay = isReplayList();
+    genreField.hidden = replay;
+    statusField.hidden = replay;
+    if (replay) {
+      state.genre = "All";
+      state.status = "All";
+      genreEl.value = "All";
+    } else {
+      fillStatusSelect();
+    }
+    fillPlatformSelect();
+    fillSortSelect();
+  }
+
   function listGames() {
+    if (isReplayList()) return replayGames;
     return games.filter((g) => state.list === "cleared" ? isCleared(g) : !isCleared(g));
   }
 
   function filteredGames() {
     const q = state.query.trim().toLowerCase();
     const list = listGames().filter((g) => {
-      if (state.genre !== "All" && g.genre !== state.genre) return false;
-      if (state.status !== "All" && g.status !== state.status) return false;
+      if (!isReplayList()) {
+        if (state.genre !== "All" && g.genre !== state.genre) return false;
+        if (state.status !== "All" && g.status !== state.status) return false;
+      }
       if (state.platform !== "All" && (g.platform || "Not listed") !== state.platform) return false;
       if (!q) return true;
-      return [g.title, g.genre, g.platform, g.status, g.rating]
-        .some((v) => String(v).toLowerCase().includes(q));
+      const fields = isReplayList()
+        ? [g.title, g.platform, g.type]
+        : [g.title, g.genre, g.platform, g.status, g.rating];
+      return fields.some((v) => String(v || "").toLowerCase().includes(q));
     });
     const copy = list.slice();
     if (state.sort === "short") copy.sort((a, b) => (a.hours ?? Infinity) - (b.hours ?? Infinity));
@@ -205,7 +266,7 @@ async function main() {
     const filtered = filteredGames();
     const active = state.query !== "" || state.genre !== "All" || state.status !== "All" || state.platform !== "All";
     resetEl.hidden = !active;
-    const listLabel = state.list === "cleared" ? "cleared" : "unfinished";
+    const listLabel = state.list === "cleared" ? "cleared" : state.list === "replay" ? "replay" : "unfinished";
     document.getElementById("showing").textContent =
       "Showing " + filtered.length + " of " + pool.length + " " + listLabel + " games.";
 
@@ -216,8 +277,26 @@ async function main() {
           ? "No games match these filters."
           : state.list === "cleared"
             ? "No games have been cleared yet."
-            : "No unfinished games are on the list."
+            : state.list === "replay"
+              ? "No replay games are on the list."
+              : "No unfinished games are on the list."
       }</p>`;
+      return;
+    }
+
+    if (isReplayList()) {
+      wrap.innerHTML = `<table>
+        <thead><tr>
+          <th>Game</th><th>Platform</th><th>Type</th>
+        </tr></thead>
+        <tbody>
+          ${filtered.map((g) => `<tr>
+            <td>${escapeHtml(g.title)}</td>
+            <td>${g.platform ? escapeHtml(g.platform) : "—"}</td>
+            <td>${g.type ? escapeHtml(g.type) : "—"}</td>
+          </tr>`).join("")}
+        </tbody>
+      </table>`;
       return;
     }
 
@@ -261,12 +340,12 @@ async function main() {
       document.querySelectorAll("[data-list]").forEach((other) => {
         other.setAttribute("aria-pressed", other === btn ? "true" : "false");
       });
-      fillStatusSelect();
+      syncListControls();
       renderTable();
     });
   });
 
-  fillStatusSelect();
+  syncListControls();
   renderTable();
 }
 

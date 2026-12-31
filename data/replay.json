@@ -1,0 +1,495 @@
+{
+  "asOf": "December 31, 2026",
+  "games": [
+    {
+      "title": "Animal Well",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Antichamber",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Bastion",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Batman: Arkham Asylum",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Batman: Arkham City",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Batman: Arkham Knight",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "BioShock",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "BioShock Infinite",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Black Mesa",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Black Myth: Wukong",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Braid",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Call of the Sea",
+      "platform": "Epic",
+      "type": "Replay"
+    },
+    {
+      "title": "Celeste",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Clair Obscur: Expedition 33",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Control",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Cronos: The New Dawn",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Desync",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Deus Ex",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Deus Ex: Human Revolution",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Deus Ex: Mankind Divided",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Dishonored",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Dishonored 2",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Doom 2016",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Doom Eternal",
+      "platform": "XGP",
+      "type": "Replay"
+    },
+    {
+      "title": "Doom the Dark Ages",
+      "platform": "XGP",
+      "type": "Replay"
+    },
+    {
+      "title": "Elden Ring",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Event[0]",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Far Cry 2",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Fez",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Firewatch",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Gears 4",
+      "platform": "XGP",
+      "type": "Replay"
+    },
+    {
+      "title": "Gears 5",
+      "platform": "XGP",
+      "type": "Replay"
+    },
+    {
+      "title": "Gears of War Ulimate",
+      "platform": "XGP",
+      "type": "Replay"
+    },
+    {
+      "title": "Gone Home",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Gunpoint",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Hades",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Halo Infinite",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Halo: The Master Chief Collection",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Hitman Absolution",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Hogwarts Legacy",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Hollow Knight",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Homesick",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Indiana Jones and the Great Circle",
+      "platform": "XGP",
+      "type": "Replay"
+    },
+    {
+      "title": "Inside",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Limbo",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Lorelei and the Laser Eyes",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Mark of the Ninja",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Mass Effect 1",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Mass Effect 2",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Mass Effect 3",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Metro 2033",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Metro: Last Light",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Mirror's Edge",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Mirror's Edge Catalyst",
+      "platform": "XGP",
+      "type": "Replay"
+    },
+    {
+      "title": "Ori and the Blind Forest",
+      "platform": "XGP",
+      "type": "Replay"
+    },
+    {
+      "title": "Ori and the Will of the Wisps",
+      "platform": "XGP",
+      "type": "Replay"
+    },
+    {
+      "title": "Outer Wilds",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Painkiller Hell & Damnation",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Portal",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Portal 2",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Prey",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Psychonauts 2",
+      "platform": "XGP",
+      "type": "Replay"
+    },
+    {
+      "title": "Quantum Break",
+      "platform": "XGP",
+      "type": "Replay"
+    },
+    {
+      "title": "Quantum Conundrum",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "QUBE",
+      "platform": "Epic",
+      "type": "Replay"
+    },
+    {
+      "title": "QUBE 2",
+      "platform": "Epic",
+      "type": "Replay"
+    },
+    {
+      "title": "Return to Castle Wolfenstein",
+      "platform": "XGP",
+      "type": "Replay"
+    },
+    {
+      "title": "Riven",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Silent Hill 2",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Sleeping Dogs",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "South Park: The Stick of Truth",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Spec Ops: The Line",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Stellar Blade",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Sunset Overdrive",
+      "platform": "XGP",
+      "type": "Replay"
+    },
+    {
+      "title": "Superhot",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Superhot: Mind Control Delete",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Supraland",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Supraland Six Inches Under",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Tacoma",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Tainted Grail: The Fall of Avalon",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "The Elder Scrolls 3: Morrowind",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "The Elder Scrolls 4: Oblivion",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "The Elder Scrolls 5: Skyrim",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "The Forgotten City",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "The Stanley Parable",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "The Swapper",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "The Talos Principle",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "The Talos Principle 2",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "The Turing Test",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "The Vanishing of Ethan Carter",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "The Witcher 3: Wild Hunt",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Titanfall 2",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Tormented Souls",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Tormented Souls 2",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Transistor",
+      "platform": "Steam",
+      "type": "Replay"
+    },
+    {
+      "title": "Wolfenstein 2",
+      "platform": "XGP",
+      "type": "Replay"
+    },
+    {
+      "title": "Wolfenstein: The New Order",
+      "platform": "Steam",
+      "type": "Replay"
+    }
+  ]
+}

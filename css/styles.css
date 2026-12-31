@@ -333,6 +333,7 @@ h1 {
 }
 
 .field { display: flex; flex-direction: column; gap: 6px; min-width: 0; flex: 1 1 170px; }
+.field[hidden] { display: none; }
 .field.grow { flex: 2 1 240px; }
 
 label { font-size: 0.85rem; font-weight: 650; color: var(--muted); }
