@@ -106,6 +106,24 @@ async function main() {
 
   document.getElementById("as-of").textContent = data.asOf ? "Status as of " + data.asOf + "." : "";
 
+  const justFinishedEl = document.getElementById("just-finished");
+  const justFinishedTitle = data.justFinished || null;
+  if (justFinishedTitle) {
+    const finishedGame = games.find((g) => g.title === justFinishedTitle);
+    const platform = finishedGame ? (finishedGame.platform || "—") : "";
+    const rating = finishedGame && finishedGame.rating ? finishedGame.rating : "";
+    const detail = [platform, rating ? "Rating " + rating : ""].filter(Boolean).join(" · ");
+    justFinishedEl.innerHTML = `<ul class="rows">
+      <li>
+        <span></span>
+        <div><div>${escapeHtml(justFinishedTitle)}</div>${detail ? `<div class="detail">${escapeHtml(detail)}</div>` : ""}</div>
+        <span class="pill">Beaten</span>
+      </li>
+    </ul>`;
+  } else {
+    justFinishedEl.innerHTML = "<p>The last game I finish will show up here.</p>";
+  }
+
   const nowPlaying = document.getElementById("now-playing");
   if (playing.length) {
     nowPlaying.innerHTML = `<ul class="rows">${playing.map((g) => `

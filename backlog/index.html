@@ -12,7 +12,11 @@
       }
     } catch (err) {}
   </script>
-  <link rel="stylesheet" href="/css/styles.css?v=20261230-2">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/css/styles.css?v=20261231-1">
 </head>
 <body>
   <header class="site-header">
@@ -46,8 +50,12 @@
     </section>
 
     <section class="section" id="current">
-      <h2>Now playing and up next</h2>
-      <div class="split">
+      <h2>Just finished, now playing and up next</h2>
+      <div class="split split-3">
+        <div class="card">
+          <h3>Just finished</h3>
+          <div id="just-finished"></div>
+        </div>
         <div class="card">
           <h3>Now playing</h3>
           <div id="now-playing"></div>
@@ -114,7 +122,7 @@
     </section>
     <a class="back-to-top" href="#progress">Back to top</a>
   </main>
-  <script src="/js/theme.js?v=20261230-2"></script>
-  <script src="/js/backlog.js?v=20261230-2"></script>
+  <script src="/js/theme.js?v=20261231-1"></script>
+  <script src="/js/backlog.js?v=20261231-1"></script>
 </body>
 </html>
