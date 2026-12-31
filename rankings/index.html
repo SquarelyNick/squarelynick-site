@@ -16,7 +16,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/css/styles.css?v=20261231-4">
+  <link rel="stylesheet" href="/css/styles.css?v=20261231-5">
 </head>
 <body>
   <header class="site-header">
@@ -41,6 +41,21 @@
     <h1>Nick's Game Rankings</h1>
     <p class="lede" id="summary">My ranked single-player games, from my favorites down.</p>
     <p class="error" id="load-error" hidden>The rankings data could not be loaded.</p>
+
+    <section class="section" id="overview">
+      <h2>Overview</h2>
+      <p id="overview-text"></p>
+      <div class="split">
+        <div class="card">
+          <h3>Games by score</h3>
+          <div class="bars" id="score-bars"></div>
+        </div>
+        <div class="card">
+          <h3>Games by release decade</h3>
+          <div class="bars" id="decade-bars"></div>
+        </div>
+      </div>
+    </section>
 
     <section class="section" id="rankings">
       <h2>Rankings</h2>
@@ -81,22 +96,7 @@
       <p class="muted" id="showing"></p>
       <div class="table-wrap" id="table-wrap"></div>
     </section>
-
-    <section class="section" id="overview">
-      <h2>Overview</h2>
-      <p id="overview-text"></p>
-      <div class="split">
-        <div class="card">
-          <h3>Games by score</h3>
-          <div class="bars" id="score-bars"></div>
-        </div>
-        <div class="card">
-          <h3>Games by release decade</h3>
-          <div class="bars" id="decade-bars"></div>
-        </div>
-      </div>
-    </section>
-    <a class="back-to-top" href="#rankings">Back to top</a>
+    <a class="back-to-top" href="#overview">Back to top</a>
   </main>
   <script src="/js/theme.js?v=20261231-1"></script>
   <script src="/js/rankings.js?v=20261231-1"></script>

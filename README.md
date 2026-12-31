@@ -1,6 +1,6 @@
 # SquarelyNick
 
-Static website for [squarelynick.com](https://squarelynick.com). Nick is a gaming streamer starting in 2027 and working through a game backlog. The site is plain HTML, CSS, and JavaScript so it can be hosted for free on GitHub Pages.
+Static website for [squarelynick.com](https://squarelynick.com). Nick is a gaming streamer working through a game backlog. The site is plain HTML, CSS, and JavaScript so it can be hosted for free on GitHub Pages.
 
 ## Pages
 
@@ -99,8 +99,7 @@ The wheel uses this file so a series can contribute at most one slice: the first
   "games": [
     {
       "title": "Exact Game Title",
-      "platform": "Steam",
-      "type": "Replay"
+      "platform": "Steam"
     }
   ]
 }
@@ -112,9 +111,10 @@ The wheel uses this file so a series can contribute at most one slice: the first
 | `games` | object[] | Replay list in original order. These games are separate from the backlog. |
 | `games[].title` | string | Exact game title. |
 | `games[].platform` | string | Store or service. Use `""` when unknown; the Replay tab shows a dash. |
-| `games[].type` | string | Replay type label, such as `"Replay"`. |
 
-The Replay tab on `/backlog/` lists these games with Game, Platform, and Type. Replay games do not count toward On the backlog, Cleared, or Hours left, and they never appear on the wheel.
+The Replay tab on `/backlog/` lists these games with Game and Platform. Replay games do not count toward On the backlog, Cleared, Hours left, or All-time finished, and they never appear on the wheel.
+
+The backlog page also shows an **All-time finished** counter. It is the size of the union of ranking titles with `finished` equal to `Yes` (case-insensitive) and backlog titles with status `Beaten`. Titles match case-insensitively after trimming whitespace. If `data/rankings.json` cannot be loaded, that counter is hidden. `Cleared` stays backlog-only.
 
 ### `data/rankings.json`
 
