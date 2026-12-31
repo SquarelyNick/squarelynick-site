@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spin for your next game · SquarelyNick</title>
+  <meta name="description" content="Pick a few backlog games and spin the wheel to choose what to play next.">
+  <script>
+    try {
+      if (localStorage.getItem("squarelynick-theme") === "orange") {
+        document.documentElement.setAttribute("data-theme", "orange");
+      }
+    } catch (err) {}
+    try {
+      if (new URLSearchParams(location.search).get("obs") === "1") {
+        document.documentElement.classList.add("obs");
+      }
+    } catch (err) {}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/css/styles.css?v=20261231-2">
+</head>
+<body class="wheel-page">
+  <header class="wheel-chrome">
+    <a class="wheel-back" href="https://squarelynick.com">squarelynick.com</a>
+    <div class="theme-picker" role="group" aria-label="Color theme">
+      <button type="button" data-theme-choice="default" aria-pressed="true" aria-label="Default color" title="Default color">
+        <span class="theme-swatch theme-swatch-default" aria-hidden="true"></span>
+      </button>
+      <button type="button" data-theme-choice="orange" aria-pressed="false" aria-label="Orange color" title="Orange color">
+        <span class="theme-swatch theme-swatch-orange" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+  <main class="wheel-wrap" id="app">
+    <h1>Spin for your next game</h1>
+    <p class="lede">Pick a handful of games still on the backlog, then spin the wheel.</p>
+    <p class="error" id="load-error" hidden>The backlog data could not be loaded.</p>
+
+    <div class="wheel-controls">
+      <button type="button" id="pick-games" disabled>Pick 8 games</button>
+      <button type="button" id="spin-wheel" disabled>Spin</button>
+    </div>
+
+    <div class="wheel-stage" id="wheel-stage" hidden>
+      <div class="wheel-pointer" aria-hidden="true"></div>
+      <canvas id="wheel-canvas" width="720" height="720" role="img" aria-label="Game wheel"></canvas>
+    </div>
+
+    <p class="wheel-status muted" id="wheel-status"></p>
+    <div class="wheel-result" id="wheel-result" aria-live="polite" aria-atomic="true"></div>
+  </main>
+  <script src="/js/theme.js?v=20261231-1"></script>
+  <script src="/js/wheel.js?v=20261231-2"></script>
+</body>
+</html>

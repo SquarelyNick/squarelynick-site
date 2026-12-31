@@ -6,6 +6,7 @@ Static website for [squarelynick.com](https://squarelynick.com). Nick is a gamin
 
 - `/` — landing page with Backlog and Rankings
 - `/backlog/` — backlog tracker
+- `/wheel/` — spin a wheel of random Backlog games to pick the next one
 - `/rankings/` — single-player game rankings
 
 Game data lives in JSON so a nightly job can update the lists without touching the pages:
@@ -21,7 +22,9 @@ From the repository root:
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000/`, `http://localhost:8000/backlog/`, and `http://localhost:8000/rankings/`.
+Then open `http://localhost:8000/`, `http://localhost:8000/backlog/`, `http://localhost:8000/wheel/`, and `http://localhost:8000/rankings/`.
+
+The wheel page picks games whose status is exactly `Backlog`. Use `?count=N` to change how many slices appear (default 8, clamped to 2–12). Add `?obs=1` for a transparent overlay with the header hidden, which is meant as an OBS browser source.
 
 ## Update the data files
 
@@ -33,7 +36,6 @@ Edit the JSON files and commit them to `main`. GitHub Pages will publish the new
 {
   "asOf": "December 29, 2026",
   "justFinished": "Exact Game Title",
-  "upNext": ["Exact Game Title"],
   "games": [
     {
       "title": "Exact Game Title",
@@ -51,9 +53,8 @@ Edit the JSON files and commit them to `main`. GitHub Pages will publish the new
 | --- | --- | --- |
 | `asOf` | string | Date shown under the progress metrics. |
 | `justFinished` | string or `null` | Exact `title` of the spreadsheet game whose Status is `Just beaten`, or `null` when no game has that status. The Just finished card looks up this title in `games` for platform and rating. |
-| `upNext` | string[] | Exact `title` values, in queue order. Games with `status` `"Playing"` appear under Now playing. |
 | `games` | object[] | Full backlog, in original list order. Finished games stay on the list with status `"Beaten"` or `"Dropped"` until they are removed. |
-| `games[].title` | string | Exact game title. Used as the key for progress, Just finished, and Up next. |
+| `games[].title` | string | Exact game title. Used as the key for progress and Just finished. Games with `status` `"Playing"` appear under Now playing. |
 | `games[].platform` | string | Store or service. Use `""` when unknown; the page shows a dash and filters it as `Not listed`. |
 | `games[].genre` | string | Genre label. |
 | `games[].hours` | number or `null` | Approximate hours. Use `null` when unknown. |

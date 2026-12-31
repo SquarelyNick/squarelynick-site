@@ -73,7 +73,6 @@ async function main() {
   }
 
   const games = data.games;
-  const upNextTitles = data.upNext || [];
   const genres = tally(games.map((g) => g.genre));
   const platforms = tally(games.map((g) => g.platform || "Not listed"));
 
@@ -85,9 +84,6 @@ async function main() {
   const playing = games.filter((g) => g.status === "Playing");
   const cleared = games.filter(isCleared).length;
   const remaining = games.length - cleared;
-  const next = upNextTitles
-    .map((title) => games.find((g) => g.title === title))
-    .filter(Boolean);
   const unfinished = games.filter((g) => !isCleared(g));
   const knownUnfinishedHours = unfinished.filter((g) => g.hours !== null).length;
   const missingUnfinishedHours = unfinished.length - knownUnfinishedHours;
@@ -134,18 +130,6 @@ async function main() {
       </li>`).join("")}</ul>`;
   } else {
     nowPlaying.innerHTML = "<p>The opening game hasn't been chosen yet.</p>";
-  }
-
-  const upNext = document.getElementById("up-next");
-  if (next.length) {
-    upNext.innerHTML = `<ul class="rows">${next.map((g, i) => `
-      <li>
-        <span class="lead">${i + 1}</span>
-        <div><div>${escapeHtml(g.title)}</div><div class="detail">${escapeHtml(details(g))}</div></div>
-        <span></span>
-      </li>`).join("")}</ul>`;
-  } else {
-    upNext.innerHTML = "<p>Upcoming games will be listed here once they're chosen.</p>";
   }
 
   fillSelect(document.getElementById("genre"), [
