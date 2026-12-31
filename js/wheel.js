@@ -25,6 +25,14 @@ function isClearedStatus(status) {
   return status === "Beaten" || status === "Dropped";
 }
 
+function hasPlatform(game) {
+  return Boolean(String(game.platform || "").trim());
+}
+
+function isWheelCandidate(game) {
+  return game.status === "Backlog" && hasPlatform(game);
+}
+
 function buildCandidatePool(games, seriesList) {
   const byTitle = new Map();
   for (const game of games) byTitle.set(normalizeTitle(game.title), game);
@@ -40,12 +48,12 @@ function buildCandidatePool(games, seriesList) {
       seriesTitles.add(normalizeTitle(game.title));
       if (!next && !isClearedStatus(game.status)) next = game;
     }
-    if (next && next.status === "Backlog") pool.push(next);
+    if (next && isWheelCandidate(next)) pool.push(next);
   }
 
   for (const game of games) {
     if (seriesTitles.has(normalizeTitle(game.title))) continue;
-    if (game.status === "Backlog") pool.push(game);
+    if (isWheelCandidate(game)) pool.push(game);
   }
 
   return pool;

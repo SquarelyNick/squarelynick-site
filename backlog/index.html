@@ -16,7 +16,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/css/styles.css?v=20261231-2">
+  <link rel="stylesheet" href="/css/styles.css?v=20261231-4">
 </head>
 <body>
   <header class="site-header">
@@ -50,15 +50,15 @@
     </section>
 
     <section class="section" id="current">
-      <h2>Just finished and now playing</h2>
+      <h2>Now playing and just finished</h2>
       <div class="split">
-        <div class="card">
-          <h3>Just finished</h3>
-          <div id="just-finished"></div>
-        </div>
         <div class="card">
           <h3>Now playing</h3>
           <div id="now-playing"></div>
+        </div>
+        <div class="card">
+          <h3>Just finished</h3>
+          <div id="just-finished"></div>
         </div>
       </div>
     </section>
@@ -69,17 +69,18 @@
       <div class="segmented" role="group" aria-label="Game list">
         <button type="button" data-list="unfinished" aria-pressed="true">On the backlog</button>
         <button type="button" data-list="cleared" aria-pressed="false">Cleared</button>
+        <button type="button" data-list="replay" aria-pressed="false">Replay</button>
       </div>
       <div class="filters">
         <div class="field grow">
           <label for="query">Search</label>
           <input id="query" type="search" placeholder="Search games, genres, or ratings" autocomplete="off">
         </div>
-        <div class="field">
+        <div class="field" id="genre-field">
           <label for="genre">Genre</label>
           <select id="genre"></select>
         </div>
-        <div class="field">
+        <div class="field" id="status-field">
           <label for="status">Status</label>
           <select id="status"></select>
         </div>
@@ -127,6 +128,6 @@
     <a class="back-to-top" href="#progress">Back to top</a>
   </main>
   <script src="/js/theme.js?v=20261231-1"></script>
-  <script src="/js/backlog.js?v=20261231-2"></script>
+  <script src="/js/backlog.js?v=20261231-4"></script>
 </body>
 </html>

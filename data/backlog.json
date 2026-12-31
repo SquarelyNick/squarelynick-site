@@ -11,6 +11,46 @@
       "rating": ""
     },
     {
+      "title": "Absolum",
+      "platform": "XGP",
+      "genre": "Action - Roguelike",
+      "hours": 15,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Abyssus",
+      "platform": "XGP",
+      "genre": "FPS Rougelike",
+      "hours": 8,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Ad Infinitum",
+      "platform": "Epic",
+      "genre": "Horror",
+      "hours": 8,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Adios",
+      "platform": "Epic",
+      "genre": "Exploration",
+      "hours": 2,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Agent A: A Puzzle in Disguise",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 5,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "AILA",
       "platform": "Steam",
       "genre": "Horror",
@@ -35,10 +75,50 @@
       "rating": ""
     },
     {
+      "title": "Amnesia: Rebirth",
+      "platform": "Epic",
+      "genre": "Horror",
+      "hours": 10,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Amnesia: The Bunker",
+      "platform": "Epic",
+      "genre": "Horror",
+      "hours": 7,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Amnesia: The Dark Descent",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 8,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Anger Foot",
       "platform": "Steam",
       "genre": "FPS",
       "hours": 8,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Anna's Quest",
+      "platform": "GoG",
+      "genre": "Puzzle",
+      "hours": 10,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Another Crab's Treasure",
+      "platform": "Epic",
+      "genre": "Souls-Like",
+      "hours": 15,
       "status": "Backlog",
       "rating": ""
     },
@@ -67,6 +147,22 @@
       "rating": ""
     },
     {
+      "title": "Behind the Frame: The Finest Scenery",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 2,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Bendy and the Ink Machine",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 6,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Betrayer",
       "platform": "GoG",
       "genre": "Horror",
@@ -79,6 +175,22 @@
       "platform": "GoG",
       "genre": "Puzzle",
       "hours": 4,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Beyond Blue",
+      "platform": "Epic",
+      "genre": "Exploration",
+      "hours": 4,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "BioShock 2",
+      "platform": "Steam",
+      "genre": "Immersive Sim",
+      "hours": 12,
       "status": "Backlog",
       "rating": ""
     },
@@ -107,6 +219,14 @@
       "rating": ""
     },
     {
+      "title": "BlazBlue Entropy Effect",
+      "platform": "XGP",
+      "genre": "Action - Rougelike",
+      "hours": 20,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Bloodstained: Ritual of the Night",
       "platform": "Epic",
       "genre": "Action Platformer",
@@ -123,10 +243,26 @@
       "rating": ""
     },
     {
+      "title": "Botanicula",
+      "platform": "Epic",
+      "genre": "Exploration",
+      "hours": 4,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Bramble: The Mountain King",
       "platform": "Steam",
       "genre": "Adventure",
       "hours": 6,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Broforce",
+      "platform": "Steam",
+      "genre": "Action - 2D",
+      "hours": 8,
       "status": "Backlog",
       "rating": ""
     },
@@ -187,6 +323,14 @@
       "rating": ""
     },
     {
+      "title": "Citizen Sleeper",
+      "platform": "Epic",
+      "genre": "Exploration",
+      "hours": 10,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Clive Barker's Hellraiser: Revival",
       "platform": "",
       "genre": "Horror",
@@ -219,9 +363,25 @@
       "rating": ""
     },
     {
+      "title": "Cradle",
+      "platform": "Steam",
+      "genre": "Exploration",
+      "hours": 6,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Creaks",
       "platform": "Steam",
       "genre": "Puzzle",
+      "hours": 6,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Creature in the Well",
+      "platform": "Epic",
+      "genre": "Action - 2D",
       "hours": 6,
       "status": "Backlog",
       "rating": ""
@@ -275,6 +435,14 @@
       "rating": ""
     },
     {
+      "title": "Cuphead",
+      "platform": "Steam",
+      "genre": "Action - 2D",
+      "hours": 15,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "CurseMark",
       "platform": "Steam",
       "genre": "Action - Roguelike",
@@ -287,6 +455,22 @@
       "platform": "GoG",
       "genre": "FPS - Old",
       "hours": 10,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Darkwood",
+      "platform": "Epic",
+      "genre": "Horror",
+      "hours": 20,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Darq",
+      "platform": "Epic",
+      "genre": "Horror",
+      "hours": 4,
       "status": "Backlog",
       "rating": ""
     },
@@ -311,6 +495,14 @@
       "platform": "Steam",
       "genre": "Exploration",
       "hours": 2,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Death's Gambit - Afterlife",
+      "platform": "Epic",
+      "genre": "Action - 2D",
+      "hours": 15,
       "status": "Backlog",
       "rating": ""
     },
@@ -347,10 +539,34 @@
       "rating": ""
     },
     {
+      "title": "Devil Daggers",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 4,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Dimhaven - The Lost Source",
       "platform": "",
       "genre": "Puzzle",
       "hours": 8,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Disco Elysium - The Final Cut",
+      "platform": "Epic",
+      "genre": "RPG",
+      "hours": 30,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Dishonored: Death of the Outsider",
+      "platform": "Epic",
+      "genre": "Immersive Sim",
+      "hours": 10,
       "status": "Backlog",
       "rating": ""
     },
@@ -395,6 +611,38 @@
       "rating": ""
     },
     {
+      "title": "Doors - Paradox",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 5,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Down in Bermuda",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 3,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Dreamfall Chapters",
+      "platform": "Steam",
+      "genre": "Exploration",
+      "hours": 25,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Dredge",
+      "platform": "XGP",
+      "genre": "Exploration",
+      "hours": 12,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Dungeons of Hinterberg",
       "platform": "Steam",
       "genre": "Adventure",
@@ -419,6 +667,14 @@
       "rating": ""
     },
     {
+      "title": "Enderal: The Forgotten Stories",
+      "platform": "Steam",
+      "genre": "RPG",
+      "hours": 75,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Escape Academy",
       "platform": "Epic",
       "genre": "Puzzle",
@@ -439,6 +695,14 @@
       "platform": "Epic",
       "genre": "Puzzle",
       "hours": 8,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Eternights",
+      "platform": "Epic",
+      "genre": "Action - 3D",
+      "hours": 12,
       "status": "Backlog",
       "rating": ""
     },
@@ -471,6 +735,22 @@
       "platform": "Epic",
       "genre": "Horror",
       "hours": 5,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Figment",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 5,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Figment 2",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 4,
       "status": "Backlog",
       "rating": ""
     },
@@ -523,6 +803,14 @@
       "rating": ""
     },
     {
+      "title": "Fract OSC",
+      "platform": "Steam",
+      "genre": "Puzzle",
+      "hours": 6,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Framed Collection",
       "platform": "GoG",
       "genre": "Puzzle",
@@ -555,10 +843,50 @@
       "rating": ""
     },
     {
+      "title": "Ghostwire: Tokyo",
+      "platform": "XGP",
+      "genre": "FPS",
+      "hours": 15,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Gravity Circuit",
       "platform": "Steam",
       "genre": "Action Platformer",
       "hours": 6,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Grime",
+      "platform": "Epic",
+      "genre": "Action Adventure",
+      "hours": 15,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Guacamelee",
+      "platform": "Epic",
+      "genre": "Action Platformer",
+      "hours": 8,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Guacamelee 2",
+      "platform": "Epic",
+      "genre": "Action Platformer",
+      "hours": 10,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Hades 2",
+      "platform": "Steam",
+      "genre": "Action - 2D",
+      "hours": 40,
       "status": "Backlog",
       "rating": ""
     },
@@ -603,10 +931,42 @@
       "rating": ""
     },
     {
+      "title": "Hidden Folks",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 4,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "High on Life",
+      "platform": "Epic",
+      "genre": "FPS",
+      "hours": 10,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "High on Life 2",
+      "platform": "XGP",
+      "genre": "FPS",
+      "hours": 15,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Hiveswap Friendsim",
       "platform": "GoG",
       "genre": "Visual Novel",
       "hours": 5,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Hollow Knight Silksong",
+      "platform": "Steam",
+      "genre": "Action - 2D",
+      "hours": 50,
       "status": "Backlog",
       "rating": ""
     },
@@ -627,10 +987,26 @@
       "rating": ""
     },
     {
+      "title": "Hue",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 5,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Huntdown",
       "platform": "Steam",
       "genre": "Action - 2D",
       "hours": 8,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Hyper Light Drifter",
+      "platform": "Steam",
+      "genre": "Action - 2D",
+      "hours": 10,
       "status": "Backlog",
       "rating": ""
     },
@@ -651,6 +1027,38 @@
       "rating": ""
     },
     {
+      "title": "Industria",
+      "platform": "Epic",
+      "genre": "FPS",
+      "hours": 4,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Islets",
+      "platform": "Epic",
+      "genre": "Action - 2D",
+      "hours": 8,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Jotun Valhalla",
+      "platform": "Epic",
+      "genre": "Adventure",
+      "hours": 5,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Kairo",
+      "platform": "Steam",
+      "genre": "Puzzle",
+      "hours": 4,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Killer Frequency",
       "platform": "Steam",
       "genre": "Exploration",
@@ -659,10 +1067,42 @@
       "rating": ""
     },
     {
+      "title": "Kingdom Come Deliverance",
+      "platform": "Steam",
+      "genre": "RPG",
+      "hours": 75,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Kingdom Come Deliverance 2",
+      "platform": "Steam",
+      "genre": "RPG",
+      "hours": 100,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Lone Survivor",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 5,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Look Outside",
       "platform": "Steam",
       "genre": "RPG",
       "hours": 20,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "LumbearJack",
+      "platform": "Epic",
+      "genre": "Adventure",
+      "hours": 2,
       "status": "Backlog",
       "rating": ""
     },
@@ -691,6 +1131,14 @@
       "rating": ""
     },
     {
+      "title": "Machinarium",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 6,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Manifold Garden",
       "platform": "Steam",
       "genre": "Puzzle",
@@ -703,6 +1151,14 @@
       "platform": "Steam",
       "genre": "RPG",
       "hours": 10,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Medal of Honor",
+      "platform": "Steam",
+      "genre": "FPS",
+      "hours": 6,
       "status": "Backlog",
       "rating": ""
     },
@@ -731,6 +1187,14 @@
       "rating": ""
     },
     {
+      "title": "Minit",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 2,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Mio: Memories in Orbit",
       "platform": "Steam",
       "genre": "Action Platformer",
@@ -751,6 +1215,14 @@
       "platform": "Steam",
       "genre": "Action - Roguelike",
       "hours": 20,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Moonlighter 2",
+      "platform": "XGP",
+      "genre": "Action - Roguelike",
+      "hours": 25,
       "status": "Backlog",
       "rating": ""
     },
@@ -803,6 +1275,14 @@
       "rating": ""
     },
     {
+      "title": "NieR: Automata",
+      "platform": "Steam",
+      "genre": "Action - 3D",
+      "hours": 35,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Nightmare Reaper",
       "platform": "Steam",
       "genre": "FPS",
@@ -835,6 +1315,14 @@
       "rating": ""
     },
     {
+      "title": "Nobody Wants to Die",
+      "platform": "Epic",
+      "genre": "Adventure",
+      "hours": 6,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Nocturnal",
       "platform": "Steam",
       "genre": "Action Platformer",
@@ -851,10 +1339,42 @@
       "rating": ""
     },
     {
+      "title": "Ogu and the Secret Forest",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 15,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Onimusha: Way of the Sword",
       "platform": "",
       "genre": "Action - 3D",
       "hours": 30,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Out of Line",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 3,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Out of Sight",
+      "platform": "Epic",
+      "genre": "Adventure",
+      "hours": 3,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Outlast",
+      "platform": "Steam",
+      "genre": "Horror",
+      "hours": 6,
       "status": "Backlog",
       "rating": ""
     },
@@ -915,10 +1435,34 @@
       "rating": ""
     },
     {
-      "title": "Queen's Domain",
-      "platform": "Steam",
-      "genre": "RPG",
-      "hours": 40,
+      "title": "Quake 1",
+      "platform": "XGP",
+      "genre": "FPS",
+      "hours": 6,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Quake 2",
+      "platform": "XGP",
+      "genre": "FPS",
+      "hours": 8,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Quake 3",
+      "platform": "XGP",
+      "genre": "FPS",
+      "hours": 8,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Quake 4",
+      "platform": "XGP",
+      "genre": "FPS",
+      "hours": 8,
       "status": "Backlog",
       "rating": ""
     },
@@ -931,10 +1475,34 @@
       "rating": ""
     },
     {
+      "title": "Radiolight",
+      "platform": "Epic",
+      "genre": "Exploration",
+      "hours": 4,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Regular Factory: Escape Room",
       "platform": "GoG",
       "genre": "Puzzle",
       "hours": 3,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Remember Me",
+      "platform": "Steam",
+      "genre": "Action - 3D",
+      "hours": 12,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Replaced",
+      "platform": "XGP",
+      "genre": "Action",
+      "hours": 12,
       "status": "Backlog",
       "rating": ""
     },
@@ -1035,6 +1603,14 @@
       "rating": ""
     },
     {
+      "title": "Return of the Obra Dinn",
+      "platform": "Steam",
+      "genre": "Puzzle",
+      "hours": 10,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Rivage",
       "platform": "Steam",
       "genre": "Puzzle",
@@ -1043,10 +1619,34 @@
       "rating": ""
     },
     {
+      "title": "Rogue Legacy",
+      "platform": "Epic",
+      "genre": "Action - Roguelike",
+      "hours": 25,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Routine",
       "platform": "Steam",
       "genre": "Horror",
       "hours": 8,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Sable",
+      "platform": "Epic",
+      "genre": "Exploration",
+      "hours": 12,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Scourgebringer",
+      "platform": "Epic",
+      "genre": "Action - Roguelike",
+      "hours": 10,
       "status": "Backlog",
       "rating": ""
     },
@@ -1067,6 +1667,14 @@
       "rating": ""
     },
     {
+      "title": "Shovel Knight",
+      "platform": "Steam",
+      "genre": "Action Platformer",
+      "hours": 8,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Silent Hill F",
       "platform": "Steam",
       "genre": "Horror",
@@ -1083,10 +1691,26 @@
       "rating": ""
     },
     {
+      "title": "Sonic Mania",
+      "platform": "Epic",
+      "genre": "Action - 2D",
+      "hours": 8,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Sorry We're Closed",
       "platform": "Epic",
       "genre": "Horror",
       "hours": 8,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Soulstice",
+      "platform": "Epic",
+      "genre": "Action - 3D",
+      "hours": 20,
       "status": "Backlog",
       "rating": ""
     },
@@ -1107,6 +1731,22 @@
       "rating": ""
     },
     {
+      "title": "Spirit of the North",
+      "platform": "Epic",
+      "genre": "Exploration",
+      "hours": 5,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Splasher",
+      "platform": "Steam",
+      "genre": "Action Platformer",
+      "hours": 6,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Sprawl",
       "platform": "Steam",
       "genre": "FPS",
@@ -1119,6 +1759,22 @@
       "platform": "Steam",
       "genre": "FPS",
       "hours": 10,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Stalker: Call of Prypiat",
+      "platform": "Steam",
+      "genre": "Action Survival",
+      "hours": 20,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Stalker: Shadow of Chornobyl",
+      "platform": "Steam",
+      "genre": "Action Survival",
+      "hours": 20,
       "status": "Backlog",
       "rating": ""
     },
@@ -1179,6 +1835,22 @@
       "rating": ""
     },
     {
+      "title": "Submerged Hidden Depths",
+      "platform": "Epic",
+      "genre": "Exploration",
+      "hours": 5,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Sunless Skies",
+      "platform": "Epic",
+      "genre": "Exploration",
+      "hours": 40,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Super Meat Boy 3D",
       "platform": "XGP",
       "genre": "Action Platformer",
@@ -1187,10 +1859,42 @@
       "rating": ""
     },
     {
+      "title": "Superbrothers: Sword & Sworcery",
+      "platform": "Steam",
+      "genre": "Adventure",
+      "hours": 4,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Supraworld",
       "platform": "",
       "genre": "Adventure",
-      "hours": null,
+      "hours": 15,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "System Shock",
+      "platform": "Steam",
+      "genre": "Immersive Sim",
+      "hours": 20,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "System Shock 2",
+      "platform": "Steam",
+      "genre": "Immersive Sim",
+      "hours": 15,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Tandem A Tale of Shadows",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 5,
       "status": "Backlog",
       "rating": ""
     },
@@ -1219,6 +1923,54 @@
       "rating": ""
     },
     {
+      "title": "The Bridge",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 5,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "The Callisto Protocol",
+      "platform": "Epic",
+      "genre": "Horror",
+      "hours": 12,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "The Captain",
+      "platform": "Epic",
+      "genre": "Adventure",
+      "hours": 12,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "The Darkside Detective",
+      "platform": "Epic",
+      "genre": "Adventure",
+      "hours": 5,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "The Darkside Detective A Fumble in the Dark",
+      "platform": "Epic",
+      "genre": "Adventure",
+      "hours": 10,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "The End is Nigh",
+      "platform": "Steam",
+      "genre": "Action Platformer",
+      "hours": 12,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "The Entropy Centre",
       "platform": "Steam",
       "genre": "Puzzle",
@@ -1231,6 +1983,22 @@
       "platform": "Steam",
       "genre": "Adventure",
       "hours": 40,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "The Forest Quartet",
+      "platform": "Epic",
+      "genre": "Puzzle",
+      "hours": 2,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "The Gunk",
+      "platform": "XGP",
+      "genre": "Action Adventure",
+      "hours": 6,
       "status": "Backlog",
       "rating": ""
     },
@@ -1339,6 +2107,14 @@
       "rating": ""
     },
     {
+      "title": "The Spirit and the Mouse",
+      "platform": "Epic",
+      "genre": "Adventure",
+      "hours": 4,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "The Technomancer",
       "platform": "Steam",
       "genre": "RPG",
@@ -1371,6 +2147,14 @@
       "rating": ""
     },
     {
+      "title": "Toem",
+      "platform": "Epic",
+      "genre": "Exploration",
+      "hours": 4,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Total Chaos",
       "platform": "Steam",
       "genre": "Horror",
@@ -1391,6 +2175,22 @@
       "platform": "Steam",
       "genre": "FPS - Parkour",
       "hours": 15,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Turnip Boy Commits Tax Evasion",
+      "platform": "Epic",
+      "genre": "Adventure",
+      "hours": 2,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Turnip Boy Robs a Bank",
+      "platform": "Epic",
+      "genre": "Adventure",
+      "hours": 5,
       "status": "Backlog",
       "rating": ""
     },
@@ -1435,6 +2235,14 @@
       "rating": ""
     },
     {
+      "title": "VVVVVV",
+      "platform": "Steam",
+      "genre": "Puzzle Platformer",
+      "hours": 4,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Weakless",
       "platform": "GoG",
       "genre": "Puzzle Platformer",
@@ -1451,6 +2259,14 @@
       "rating": ""
     },
     {
+      "title": "Werewolf: The Apocalypse Earthblood",
+      "platform": "Epic",
+      "genre": "Action - 3D",
+      "hours": 10,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Wo Long: Fallen Dynasty",
       "platform": "XGP",
       "genre": "Souls-Like",
@@ -1459,10 +2275,34 @@
       "rating": ""
     },
     {
+      "title": "Wolfenstein: The Old Blood",
+      "platform": "XGP",
+      "genre": "FPS",
+      "hours": 8,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Wonder Boy the Dragons Trap",
+      "platform": "Epic",
+      "genre": "Action Platformer",
+      "hours": 6,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
       "title": "Wuchang: Fallen Feathers",
       "platform": "XGP",
       "genre": "Souls-Like",
       "hours": 35,
+      "status": "Backlog",
+      "rating": ""
+    },
+    {
+      "title": "Yoku's Island Express",
+      "platform": "Epic",
+      "genre": "Action Platformer",
+      "hours": 6,
       "status": "Backlog",
       "rating": ""
     }

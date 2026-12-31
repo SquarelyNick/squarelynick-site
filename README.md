@@ -13,6 +13,7 @@ Game data lives in JSON so a nightly job can update the lists without touching t
 
 - `data/backlog.json`
 - `data/series.json`
+- `data/replay.json`
 - `data/rankings.json`
 
 ## Preview locally
@@ -25,7 +26,7 @@ python3 -m http.server 8000
 
 Then open `http://localhost:8000/`, `http://localhost:8000/backlog/`, `http://localhost:8000/wheel/`, and `http://localhost:8000/rankings/`.
 
-The wheel page builds a candidate pool from `data/backlog.json` and `data/series.json`. Games that are not in any series are candidates when their status is exactly `Backlog`. For each series, the wheel looks up titles in listed order, ignoring titles that are missing from the backlog, and matching case-insensitively after trimming whitespace. It finds the first game whose status is not `Beaten` and not `Dropped`. If that game is `Backlog`, it is the series' only candidate. If it is `Playing`, the series contributes nothing. A series therefore appears at most once, and only as the next game in that series. Use `?count=N` to change how many slices appear (default 6, clamped to 2–12). Add `?obs=1` for a transparent overlay with the header hidden, which is meant as an OBS browser source.
+The wheel page builds a candidate pool from `data/backlog.json` and `data/series.json`. Replay games are never candidates. A blank, empty, or whitespace-only `platform` means the game is not owned yet, so it is never a wheel candidate. Games that are not in any series are candidates when their status is exactly `Backlog` and they have a platform. For each series, the wheel looks up titles in listed order, ignoring titles that are missing from the backlog, and matching case-insensitively after trimming whitespace. It finds the first game whose status is not `Beaten` and not `Dropped`. If that game is `Backlog` and has a platform, it is the series' only candidate. If it is `Playing` or has a blank platform, the series contributes nothing and the wheel does not skip ahead to a later game. A series therefore appears at most once, and only as the next game in that series. Use `?count=N` to change how many slices appear (default 6, clamped to 2–12). Add `?obs=1` for a transparent overlay with the header hidden, which is meant as an OBS browser source.
 
 ## Update the data files
 
@@ -56,7 +57,7 @@ Edit the JSON files and commit them to `main`. GitHub Pages will publish the new
 | `justFinished` | string or `null` | Exact `title` of the spreadsheet game whose Status is `Just beaten`, or `null` when no game has that status. The Just finished card looks up this title in `games` for platform and rating. |
 | `games` | object[] | Full backlog, in original list order. Finished games stay on the list with status `"Beaten"` or `"Dropped"` until they are removed. |
 | `games[].title` | string | Exact game title. Used as the key for progress and Just finished. Games with `status` `"Playing"` appear under Now playing. |
-| `games[].platform` | string | Store or service. Use `""` when unknown; the page shows a dash and filters it as `Not listed`. |
+| `games[].platform` | string | Store or service. Use `""` when unknown or not owned yet; the page shows a dash and filters it as `Not listed`. A blank platform keeps the game off the wheel. |
 | `games[].genre` | string | Genre label. |
 | `games[].hours` | number or `null` | Approximate hours. Use `null` when unknown. |
 | `games[].status` | string | `"Backlog"`, `"Playing"`, `"Beaten"`, or `"Dropped"`. A game is unfinished while it is Backlog or Playing. A game is cleared when it is Beaten or Dropped, including games that were not a good fit. Never store `"Just beaten"` in this field. |
@@ -88,7 +89,32 @@ Spreadsheet Status mapping for the nightly job:
 | `series[].name` | string | Series label. |
 | `series[].games` | string[] | Exact backlog `title` values, in play order. Matching is case-insensitive and whitespace-trimmed. Titles that are not in `data/backlog.json` are ignored. |
 
-The wheel uses this file so a series can contribute at most one slice: the first unfinished game in that series, and only while that game is still `Backlog`. Later games in the same series stay off the wheel until earlier ones are `Beaten` or `Dropped`.
+The wheel uses this file so a series can contribute at most one slice: the first unfinished game in that series, and only while that game is still `Backlog` and has a platform. If that next game is `Playing` or has a blank platform, the series contributes nothing. Later games in the same series stay off the wheel until earlier ones are `Beaten` or `Dropped`.
+
+### `data/replay.json`
+
+```json
+{
+  "asOf": "December 31, 2026",
+  "games": [
+    {
+      "title": "Exact Game Title",
+      "platform": "Steam",
+      "type": "Replay"
+    }
+  ]
+}
+```
+
+| Field | Type | Notes |
+| --- | --- | --- |
+| `asOf` | string | Date for the replay list. |
+| `games` | object[] | Replay list in original order. These games are separate from the backlog. |
+| `games[].title` | string | Exact game title. |
+| `games[].platform` | string | Store or service. Use `""` when unknown; the Replay tab shows a dash. |
+| `games[].type` | string | Replay type label, such as `"Replay"`. |
+
+The Replay tab on `/backlog/` lists these games with Game, Platform, and Type. Replay games do not count toward On the backlog, Cleared, or Hours left, and they never appear on the wheel.
 
 ### `data/rankings.json`
 
