@@ -12,6 +12,7 @@ Static website for [squarelynick.com](https://squarelynick.com). Nick is a gamin
 Game data lives in JSON so a nightly job can update the lists without touching the pages:
 
 - `data/backlog.json`
+- `data/series.json`
 - `data/rankings.json`
 
 ## Preview locally
@@ -24,7 +25,7 @@ python3 -m http.server 8000
 
 Then open `http://localhost:8000/`, `http://localhost:8000/backlog/`, `http://localhost:8000/wheel/`, and `http://localhost:8000/rankings/`.
 
-The wheel page picks games whose status is exactly `Backlog`. Use `?count=N` to change how many slices appear (default 8, clamped to 2–12). Add `?obs=1` for a transparent overlay with the header hidden, which is meant as an OBS browser source.
+The wheel page builds a candidate pool from `data/backlog.json` and `data/series.json`. Games that are not in any series are candidates when their status is exactly `Backlog`. For each series, the wheel looks up titles in listed order, ignoring titles that are missing from the backlog, and matching case-insensitively after trimming whitespace. It finds the first game whose status is not `Beaten` and not `Dropped`. If that game is `Backlog`, it is the series' only candidate. If it is `Playing`, the series contributes nothing. A series therefore appears at most once, and only as the next game in that series. Use `?count=N` to change how many slices appear (default 6, clamped to 2–12). Add `?obs=1` for a transparent overlay with the header hidden, which is meant as an OBS browser source.
 
 ## Update the data files
 
@@ -67,6 +68,27 @@ Spreadsheet Status mapping for the nightly job:
 - If no spreadsheet row has Status `Just beaten`, set `justFinished` to `null`.
 - Spreadsheet `Backlog`, `Playing`, `Beaten`, and `Dropped` copy through to `games[].status` unchanged.
 - At most one game should be `Just beaten`. If more than one appears, use the last one in sheet order for `justFinished` and store every such game as `"Beaten"`.
+
+### `data/series.json`
+
+```json
+{
+  "series": [
+    {
+      "name": "Resident Evil",
+      "games": ["Resident Evil 1", "Resident Evil 2"]
+    }
+  ]
+}
+```
+
+| Field | Type | Notes |
+| --- | --- | --- |
+| `series` | object[] | Ordered series used only by the wheel page. |
+| `series[].name` | string | Series label. |
+| `series[].games` | string[] | Exact backlog `title` values, in play order. Matching is case-insensitive and whitespace-trimmed. Titles that are not in `data/backlog.json` are ignored. |
+
+The wheel uses this file so a series can contribute at most one slice: the first unfinished game in that series, and only while that game is still `Backlog`. Later games in the same series stay off the wheel until earlier ones are `Beaten` or `Dropped`.
 
 ### `data/rankings.json`
 

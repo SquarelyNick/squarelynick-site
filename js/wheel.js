@@ -1,4 +1,4 @@
-const DEFAULT_COUNT = 8;
+const DEFAULT_COUNT = 6;
 const MIN_COUNT = 2;
 const MAX_COUNT = 12;
 const TAU = Math.PI * 2;
@@ -15,6 +15,40 @@ function readParams() {
     obs: params.get("obs") === "1",
     count: clampCount(params.get("count")),
   };
+}
+
+function normalizeTitle(title) {
+  return String(title || "").trim().toLowerCase();
+}
+
+function isClearedStatus(status) {
+  return status === "Beaten" || status === "Dropped";
+}
+
+function buildCandidatePool(games, seriesList) {
+  const byTitle = new Map();
+  for (const game of games) byTitle.set(normalizeTitle(game.title), game);
+
+  const seriesTitles = new Set();
+  const pool = [];
+
+  for (const series of seriesList || []) {
+    let next = null;
+    for (const title of series.games || []) {
+      const game = byTitle.get(normalizeTitle(title));
+      if (!game) continue;
+      seriesTitles.add(normalizeTitle(game.title));
+      if (!next && !isClearedStatus(game.status)) next = game;
+    }
+    if (next && next.status === "Backlog") pool.push(next);
+  }
+
+  for (const game of games) {
+    if (seriesTitles.has(normalizeTitle(game.title))) continue;
+    if (game.status === "Backlog") pool.push(game);
+  }
+
+  return pool;
 }
 
 function shuffle(list) {
@@ -193,16 +227,21 @@ async function main() {
   pickBtn.textContent = "Pick " + count + " games";
 
   let data;
+  let seriesData;
   try {
-    const res = await fetch("/data/backlog.json");
-    if (!res.ok) throw new Error("bad status");
-    data = await res.json();
+    const [backlogRes, seriesRes] = await Promise.all([
+      fetch("/data/backlog.json"),
+      fetch("/data/series.json"),
+    ]);
+    if (!backlogRes.ok || !seriesRes.ok) throw new Error("bad status");
+    data = await backlogRes.json();
+    seriesData = await seriesRes.json();
   } catch (err) {
     errorEl.hidden = false;
     return;
   }
 
-  const pool = (data.games || []).filter((game) => game.status === "Backlog");
+  const pool = buildCandidatePool(data.games || [], seriesData.series || []);
   let picked = [];
   let rotation = 0;
   let spinning = false;
@@ -223,7 +262,7 @@ async function main() {
     setRotation(canvas, rotation);
     canvas.setAttribute(
       "aria-label",
-      "Wheel with " + picked.length + " games: " + picked.map((game) => game.title).join(", ")
+      "Wheel with " + picked.length + " games: " + picked.map((game) => game.title).join(" · ")
     );
   }
 
@@ -251,7 +290,7 @@ async function main() {
     if (!picked.length) {
       stage.hidden = true;
       spinBtn.disabled = true;
-      statusEl.textContent = pool.length + " Backlog games are available. Pick " +
+      statusEl.textContent = pool.length + " games are available. Pick " +
         Math.min(count, pool.length) + " to fill the wheel.";
       announce("");
     }
