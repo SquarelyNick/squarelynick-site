@@ -19,22 +19,6 @@ function isCleared(game) {
   return game.status === "Beaten" || game.status === "Dropped";
 }
 
-function titleKey(title) {
-  return String(title || "").trim().toLowerCase();
-}
-
-function allTimeFinishedCount(backlogGames, rankingGames) {
-  const keys = new Set();
-  for (const game of rankingGames) {
-    if (String(game.finished || "").trim().toLowerCase() === "yes") keys.add(titleKey(game.game));
-  }
-  for (const game of backlogGames) {
-    if (game.status === "Beaten") keys.add(titleKey(game.title));
-  }
-  keys.delete("");
-  return keys.size;
-}
-
 function details(game) {
   return [game.genre, game.platform, game.hours === null ? "" : "approx. " + game.hours + " hours"].filter(Boolean).join(" · ");
 }
@@ -80,7 +64,6 @@ async function main() {
   const errorEl = document.getElementById("load-error");
   let data;
   let replayGames = [];
-  let rankingGames = null;
   try {
     const res = await fetch("/data/backlog.json");
     if (!res.ok) throw new Error("bad status");
@@ -88,15 +71,6 @@ async function main() {
   } catch (err) {
     errorEl.hidden = false;
     return;
-  }
-  try {
-    const rankingsRes = await fetch("/data/rankings.json");
-    if (rankingsRes.ok) {
-      const rankingsData = await rankingsRes.json();
-      rankingGames = rankingsData.games || [];
-    }
-  } catch (err) {
-    rankingGames = null;
   }
   try {
     const replayRes = await fetch("/data/replay.json");
@@ -124,19 +98,11 @@ async function main() {
   const knownUnfinishedHours = unfinished.filter((g) => g.hours !== null).length;
   const missingUnfinishedHours = unfinished.length - knownUnfinishedHours;
 
-  const metrics = [
+  document.getElementById("metrics").innerHTML = [
     [remaining, "On the backlog", playing.length ? playing.length + " now playing" : "Games still to play"],
     [cleared, "Cleared", beaten + " beaten · " + dropped + " dropped"],
     [formatHoursLeft(games), "Hours left", missingUnfinishedHours ? "Approx. total; some games have no estimate" : "Approx. hours for unfinished games"],
-  ];
-  if (rankingGames) {
-    metrics.push([
-      allTimeFinishedCount(games, rankingGames),
-      "All-time finished",
-      "Ranked finishes plus backlog games marked Beaten",
-    ]);
-  }
-  document.getElementById("metrics").innerHTML = metrics.map(([value, label, detail]) => `
+  ].map(([value, label, detail]) => `
     <div class="metric">
       <strong>${value}</strong>
       <span>${label}</span>
