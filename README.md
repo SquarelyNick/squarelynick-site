@@ -112,9 +112,7 @@ The wheel uses this file so a series can contribute at most one slice: the first
 | `games[].title` | string | Exact game title. |
 | `games[].platform` | string | Store or service. Use `""` when unknown; the Replay tab shows a dash. |
 
-The Replay tab on `/backlog/` lists these games with Game and Platform. Replay games do not count toward On the backlog, Cleared, Hours left, or All-time finished, and they never appear on the wheel.
-
-The backlog page also shows an **All-time finished** counter. It is the size of the union of ranking titles with `finished` equal to `Yes` (case-insensitive) and backlog titles with status `Beaten`. Titles match case-insensitively after trimming whitespace. If `data/rankings.json` cannot be loaded, that counter is hidden. `Cleared` stays backlog-only.
+The Replay tab on `/backlog/` lists these games with Game and Platform. Replay games do not count toward On the backlog, Cleared, or Hours left, and they never appear on the wheel.
 
 ### `data/rankings.json`
 
