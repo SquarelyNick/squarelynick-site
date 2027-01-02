@@ -1,0 +1,130 @@
+@font-face {
+  font-family: "Montserrat";
+  src: url("/fonts/Montserrat-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("/fonts/BebasNeue-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 540px;
+  height: 72px;
+  overflow: hidden;
+  background: #141311;
+}
+
+html.obs,
+html.obs body {
+  background: transparent;
+}
+
+.webcam-bar {
+  position: relative;
+  width: 540px;
+  height: 72px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #181614;
+}
+
+.webcam-bar[hidden] {
+  display: none;
+}
+
+.bar-stripes,
+.bar-tab {
+  position: absolute;
+  inset: 0;
+  width: 540px;
+  height: 72px;
+  pointer-events: none;
+}
+
+.bar-now,
+.bar-playing-label {
+  position: absolute;
+  left: 0;
+  width: 104px;
+  color: #fff;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1;
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+
+.bar-now {
+  top: 14px;
+}
+
+.bar-playing-label {
+  top: 36px;
+}
+
+.bar-title {
+  position: absolute;
+  left: 122px;
+  top: 14px;
+  max-width: 374px;
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.bar-left {
+  position: absolute;
+  left: 122px;
+  top: 46px;
+  color: #ff994d;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.bar-fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 28px 0 22px;
+}
+
+.bar-fallback[hidden],
+.bar-playing[hidden] {
+  display: none;
+}
+
+.bar-fallback-count {
+  color: #ff994d;
+  font-family: "Montserrat", sans-serif;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.bar-fallback-rest {
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+}

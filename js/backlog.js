@@ -110,7 +110,7 @@ async function main() {
     </div>
   `).join("");
 
-  document.getElementById("as-of").textContent = data.asOf ? "Status as of " + data.asOf + "." : "";
+  document.getElementById("as-of").textContent = data.asOf ? "Last updated " + data.asOf + "." : "";
 
   const justFinishedEl = document.getElementById("just-finished");
   const justFinishedTitle = data.justFinished || null;
@@ -266,9 +266,10 @@ async function main() {
     const filtered = filteredGames();
     const active = state.query !== "" || state.genre !== "All" || state.status !== "All" || state.platform !== "All";
     resetEl.hidden = !active;
-    const listLabel = state.list === "cleared" ? "cleared" : state.list === "replay" ? "replay" : "unfinished";
-    document.getElementById("showing").textContent =
-      "Showing " + filtered.length + " of " + pool.length + " " + listLabel + " games.";
+    const listLabel = state.list === "cleared" ? "cleared" : state.list === "replay" ? "replay" : "";
+    document.getElementById("showing").textContent = listLabel
+      ? "Showing " + filtered.length + " of " + pool.length + " " + listLabel + " games."
+      : "Showing " + filtered.length + " of " + pool.length + " games.";
 
     const wrap = document.getElementById("table-wrap");
     if (!filtered.length) {
