@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=540, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Now playing bar · SquarelyNick</title>
+  <script>
+    try {
+      if (new URLSearchParams(location.search).get("obs") === "1") {
+        document.documentElement.classList.add("obs");
+      }
+    } catch (err) {}
+  </script>
+  <link rel="icon" href="/favicon.ico?v=2" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/site.webmanifest?v=2">
+  <link rel="stylesheet" href="/css/bar.css?v=20270102-1">
+</head>
+<body>
+  <div class="webcam-bar" id="bar" hidden>
+    <svg class="bar-stripes" viewBox="0 0 540 72" aria-hidden="true" focusable="false">
+      <polygon points="513,0 524,0 498,72 487,72" fill="rgba(230, 81, 0, 0.275)"></polygon>
+      <polygon points="533,0 546,0 520,72 507,72" fill="#e65100"></polygon>
+    </svg>
+    <svg class="bar-tab" viewBox="0 0 540 72" aria-hidden="true" focusable="false">
+      <polygon id="tab-shape" points="0,0 110,0 96,72 0,72" fill="#e65100"></polygon>
+    </svg>
+    <div class="bar-playing" id="playing-view">
+      <span class="bar-now">NOW</span>
+      <span class="bar-playing-label">PLAYING</span>
+      <span class="bar-title" id="title"></span>
+      <span class="bar-left" id="left"></span>
+    </div>
+    <div class="bar-fallback" id="fallback-view" hidden>
+      <span class="bar-fallback-count" id="fallback-count"></span>
+      <span class="bar-fallback-rest">LEFT ON THE BACKLOG</span>
+    </div>
+  </div>
+  <script src="/js/bar.js?v=20270102-1"></script>
+</body>
+</html>

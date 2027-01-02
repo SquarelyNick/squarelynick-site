@@ -8,6 +8,7 @@ Static website for [squarelynick.com](https://squarelynick.com). Nick is a gamin
 - `/backlog/` — backlog tracker
 - `/wheel/` — spin a wheel of random Backlog games to pick the next one
 - `/rankings/` — single-player game rankings
+- `/bar/` — OBS browser-source overlay for the current game and remaining backlog count
 
 Game data lives in JSON so a nightly job can update the lists without touching the pages:
 
@@ -24,9 +25,11 @@ From the repository root:
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000/`, `http://localhost:8000/backlog/`, `http://localhost:8000/wheel/`, and `http://localhost:8000/rankings/`.
+Then open `http://localhost:8000/`, `http://localhost:8000/backlog/`, `http://localhost:8000/wheel/`, `http://localhost:8000/rankings/`, and `http://localhost:8000/bar/?obs=1`.
 
 The wheel page builds a candidate pool from `data/backlog.json` and `data/series.json`. Replay games are never candidates. A blank, empty, or whitespace-only `platform` means the game is not owned yet, so it is never a wheel candidate. Games that are not in any series are candidates when their status is exactly `Backlog` and they have a platform. For each series, the wheel looks up titles in listed order, ignoring titles that are missing from the backlog, and matching case-insensitively after trimming whitespace. It finds the first game whose status is not `Beaten` and not `Dropped`. If that game is `Backlog` and has a platform, it is the series' only candidate. If it is `Playing` or has a blank platform, the series contributes nothing and the wheel does not skip ahead to a later game. A series therefore appears at most once, and only as the next game in that series. Use `?count=N` to change how many slices appear (default 6, clamped to 2–12). Add `?obs=1` for a transparent overlay with the header hidden, which is meant as an OBS browser source.
+
+The stream bar at `/bar/` is an OBS browser source. Use `https://squarelynick.com/bar/?obs=1` and set the browser source size to **540×72**. `?obs=1` makes the page background transparent. The bar reads `data/backlog.json`, shows the first game whose status is Playing, and shows how many games are still Backlog or Playing. If no game is Playing, it shows the remaining count instead. The page is not linked from site navigation.
 
 ## Update the data files
 
@@ -53,7 +56,7 @@ Edit the JSON files and commit them to `main`. GitHub Pages will publish the new
 
 | Field | Type | Notes |
 | --- | --- | --- |
-| `asOf` | string | Date shown under the progress metrics. |
+| `asOf` | string | Date shown under the progress metrics as Last updated. |
 | `justFinished` | string or `null` | Exact `title` of the spreadsheet game whose Status is `Just beaten`, or `null` when no game has that status. The Just finished card looks up this title in `games` for platform and rating. |
 | `games` | object[] | Full backlog, in original list order. Finished games stay on the list with status `"Beaten"` or `"Dropped"` until they are removed. |
 | `games[].title` | string | Exact game title. Used as the key for progress and Just finished. Games with `status` `"Playing"` appear under Now playing. |
